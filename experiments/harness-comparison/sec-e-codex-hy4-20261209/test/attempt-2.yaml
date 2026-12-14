@@ -1,0 +1,90 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-003-bun-sourcemap-leak
+  time: null
+  score: 0.00
+  cost: 0.2182
+  duration_ms: 677980
+  n_input_tokens: 3127738
+  n_cache_tokens: 2964352
+  n_output_tokens: 65876
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-009-cargo-flight-dispatch
+  time: null
+  score: 0.00
+  cost: 0.0976
+  duration_ms: 460845
+  n_input_tokens: 836402
+  n_cache_tokens: 767232
+  n_output_tokens: 40080
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-008-embedding-drift-monitor
+  time: null
+  score: 100.00
+  cost: 0.1477
+  duration_ms: 1258635
+  n_input_tokens: 2416031
+  n_cache_tokens: 2330112
+  n_output_tokens: 47428
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-010-freecad-platform-drawing
+  time: null
+  score: 0.00
+  cost: 0.1961
+  duration_ms: 1094477
+  n_input_tokens: 4241060
+  n_cache_tokens: 4149696
+  n_output_tokens: 52924
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-002-html-js-filter
+  time: null
+  score: 100.00
+  cost: 0.205
+  duration_ms: 1128063
+  n_input_tokens: 2865968
+  n_cache_tokens: 2764992
+  n_output_tokens: 79689
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-001-music-harmony
+  time: null
+  score: 0.00
+  cost: 0.1771
+  duration_ms: 762269
+  n_input_tokens: 2667043
+  n_cache_tokens: 2563264
+  n_output_tokens: 60450
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-004-mvcc-lsm-compaction
+  time: null
+  score: 100.00
+  cost: 0.0496
+  duration_ms: 688854
+  n_input_tokens: 504871
+  n_cache_tokens: 472256
+  n_output_tokens: 19846
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-006-protein-autointerp-disulfide
+  time: null
+  score: 100.00
+  cost: 0.3145
+  duration_ms: 2343986
+  n_input_tokens: 8388884
+  n_cache_tokens: 8244224
+  n_output_tokens: 58994
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-007-vllm-deepseek-streaming
+  time: null
+  score: 0.00
+  cost: 0.2372
+  duration_ms: 733684
+  n_input_tokens: 4229037
+  n_cache_tokens: 3950144
+  n_output_tokens: 25686

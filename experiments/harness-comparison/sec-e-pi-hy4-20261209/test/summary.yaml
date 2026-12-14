@@ -1,0 +1,9 @@
+time: null
+score_mean: 35.0
+score_std: 7.07
+n_attempt: 2
+cost: 2.26
+duration_ms: 39064188
+n_input_tokens: 40034867
+n_cache_tokens: 38420992.0
+n_output_tokens: 577945.0

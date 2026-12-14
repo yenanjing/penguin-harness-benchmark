@@ -1,0 +1,100 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-003-bun-sourcemap-leak
+  time: null
+  score: null
+  cost: null
+  duration_ms: 2353
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-009-cargo-flight-dispatch
+  time: null
+  score: null
+  cost: null
+  duration_ms: 2393
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-008-embedding-drift-monitor
+  time: null
+  score: null
+  cost: null
+  duration_ms: 1748
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-005-foodstuff-beta-activity
+  time: null
+  score: null
+  cost: null
+  duration_ms: 1591
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-010-freecad-platform-drawing
+  time: null
+  score: null
+  cost: null
+  duration_ms: 1624
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-002-html-js-filter
+  time: null
+  score: null
+  cost: null
+  duration_ms: 1379
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-001-music-harmony
+  time: null
+  score: null
+  cost: null
+  duration_ms: 1430
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-004-mvcc-lsm-compaction
+  time: null
+  score: null
+  cost: null
+  duration_ms: 3954
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-006-protein-autointerp-disulfide
+  time: null
+  score: null
+  cost: null
+  duration_ms: 1440
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-007-vllm-deepseek-streaming
+  time: null
+  score: null
+  cost: null
+  duration_ms: 1455
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null

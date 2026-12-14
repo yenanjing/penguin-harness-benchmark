@@ -1,0 +1,16 @@
+experiment_id: sec-d-dsh-hy4-20261209
+status: published
+submit_time: '2026-12-14T21:32:19Z'
+harness_name: DeepSeek Harness
+harness_version: 0.2.1-rc.2
+model_name: hy4
+model_provider: hunyuan
+thinking_level: high
+test_data:
+- penguinharness-benchmark-sec-d
+notes: >-
+  Model: hy4, called via the standard OpenAI-compatible
+  chat/completions and responses APIs; reasoning_effort=high requested per call.
+  Costs use the MMSP catalog TokenDance hy4 rates ($0.428571/M input,
+  $0.021429/M cached input, $1.285714/M output, checked 2026-12-09).
+  Token counts come from harness session logs where available; null otherwise.

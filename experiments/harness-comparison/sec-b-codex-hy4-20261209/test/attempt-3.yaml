@@ -1,0 +1,100 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-008-bandit-interprocedural-taint-checks
+  time: null
+  score: 100.00
+  cost: 0.3587
+  duration_ms: 759490
+  n_input_tokens: 6793105
+  n_cache_tokens: 6467008
+  n_output_tokens: 62496
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-003-dateutil-rfc5545-timezone-interop
+  time: null
+  score: 100.00
+  cost: 1.552
+  duration_ms: 4843515
+  n_input_tokens: 20894099
+  n_cache_tokens: 18795072
+  n_output_tokens: 194205
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-007-etree-xml-diff-patch
+  time: null
+  score: 100.00
+  cost: 0.3307
+  duration_ms: 858040
+  n_input_tokens: 6105062
+  n_cache_tokens: 5862464
+  n_output_tokens: 78643
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-002-expr-try-catch-errors
+  time: null
+  score: 100.00
+  cost: 0.62
+  duration_ms: 1257292
+  n_input_tokens: 13765807
+  n_cache_tokens: 13219328
+  n_output_tokens: 79763
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-004-httpx-streaming-json-iteration
+  time: null
+  score: 100.00
+  cost: 0.151
+  duration_ms: 499814
+  n_input_tokens: 3402899
+  n_cache_tokens: 3324864
+  n_output_tokens: 36048
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-006-katex-multicolumn-array-spans
+  time: null
+  score: 100.00
+  cost: 1.0813
+  duration_ms: 2481836
+  n_input_tokens: 18275956
+  n_cache_tokens: 17001408
+  n_output_tokens: 132764
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-009-kysely-window-grouping-helpers
+  time: null
+  score: 100.00
+  cost: 2.0654
+  duration_ms: 3889042
+  n_input_tokens: 30101143
+  n_cache_tokens: 27242496
+  n_output_tokens: 199475
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-010-pest-character-class-coalescing
+  time: null
+  score: 0.00
+  cost: 1.1089
+  duration_ms: 2243635
+  n_input_tokens: 15029447
+  n_cache_tokens: 13540096
+  n_output_tokens: 140321
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-001-prometheus-typed-label-sorting
+  time: null
+  score: 100.00
+  cost: 0.4558
+  duration_ms: 1710171
+  n_input_tokens: 7721625
+  n_cache_tokens: 7251072
+  n_output_tokens: 76826
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-005-superjson-error-stack-serialization
+  time: null
+  score: 0.00
+  cost: 0.16
+  duration_ms: 737955
+  n_input_tokens: 2759085
+  n_cache_tokens: 2669248
+  n_output_tokens: 50033

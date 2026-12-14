@@ -1,0 +1,100 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-006-finance-4020-tax-prep-summary
+  time: null
+  score: null
+  cost: null
+  duration_ms: 19081
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-007-hr-5066-intern-program-coordination
+  time: null
+  score: null
+  cost: null
+  duration_ms: 19518
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-008-marketing-1011-ad-performance-review
+  time: null
+  score: null
+  cost: null
+  duration_ms: 19402
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-003-marketing-1040-budget-reallocation
+  time: null
+  score: null
+  cost: null
+  duration_ms: 17681
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-009-operations-1271-twilio-facilities-emergency
+  time: null
+  score: null
+  cost: null
+  duration_ms: 17714
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-004-operations-1323-access-request-validation
+  time: null
+  score: null
+  cost: null
+  duration_ms: 14836
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-010-operations-1386-hazmat-shipping-compliance
+  time: null
+  score: null
+  cost: null
+  duration_ms: 17829
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-001-sales-501-multi-hop-lookup
+  time: null
+  score: null
+  cost: null
+  duration_ms: 19106
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-002-sales-504-recency-selection
+  time: null
+  score: null
+  cost: null
+  duration_ms: 17696
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-005-support-1511-helpscout-customer-merge
+  time: null
+  score: null
+  cost: null
+  duration_ms: 14367
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null

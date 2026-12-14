@@ -1,0 +1,100 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-006-finance-4020-tax-prep-summary
+  time: null
+  score: 0.00
+  cost: 0.0826
+  duration_ms: 242632
+  n_input_tokens: 1095307
+  n_cache_tokens: 993216
+  n_output_tokens: 13665
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-007-hr-5066-intern-program-coordination
+  time: null
+  score: 0.00
+  cost: 0.0802
+  duration_ms: 281360
+  n_input_tokens: 1338205
+  n_cache_tokens: 1265664
+  n_output_tokens: 17116
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-008-marketing-1011-ad-performance-review
+  time: null
+  score: 0.00
+  cost: 0.0734
+  duration_ms: 238135
+  n_input_tokens: 950192
+  n_cache_tokens: 863360
+  n_output_tokens: 13774
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-003-marketing-1040-budget-reallocation
+  time: null
+  score: 0.00
+  cost: 0.0974
+  duration_ms: 305952
+  n_input_tokens: 1352743
+  n_cache_tokens: 1235776
+  n_output_tokens: 16147
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-009-operations-1271-twilio-facilities-emergency
+  time: null
+  score: 0.00
+  cost: null
+  duration_ms: 89463
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-004-operations-1323-access-request-validation
+  time: null
+  score: 0.00
+  cost: 0.1015
+  duration_ms: 328512
+  n_input_tokens: 1525884
+  n_cache_tokens: 1406912
+  n_output_tokens: 15830
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-010-operations-1386-hazmat-shipping-compliance
+  time: null
+  score: 0.00
+  cost: null
+  duration_ms: 88339
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-001-sales-501-multi-hop-lookup
+  time: null
+  score: 0.00
+  cost: 0.098
+  duration_ms: 339321
+  n_input_tokens: 1399013
+  n_cache_tokens: 1304576
+  n_output_tokens: 23025
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-002-sales-504-recency-selection
+  time: null
+  score: 0.00
+  cost: 0.1191
+  duration_ms: 345672
+  n_input_tokens: 1804511
+  n_cache_tokens: 1664640
+  n_output_tokens: 18298
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-005-support-1511-helpscout-customer-merge
+  time: null
+  score: 0.00
+  cost: 0.0
+  duration_ms: 61311
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0

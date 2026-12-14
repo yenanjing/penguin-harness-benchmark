@@ -34,3 +34,31 @@ values:
       - { experiment_id: sec-c-codex-deepseek-flash-1017-20261029, phase: test, metric: score_mean }
       - { experiment_id: sec-d-codex-deepseek-flash-1017-20261029, phase: test, metric: score_mean }
       - { experiment_id: sec-e-codex-deepseek-flash-1017-20261029, phase: test, metric: score_mean }
+  - op: mean
+    args:
+      - { experiment_id: sec-a-dsh-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-b-dsh-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-c-dsh-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-d-dsh-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-e-dsh-hy4-20261209, phase: test, metric: score_mean }
+  - op: mean
+    args:
+      - { experiment_id: sec-a-penguin-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-b-penguin-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-c-penguin-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-d-penguin-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-e-penguin-hy4-20261209, phase: test, metric: score_mean }
+  - op: mean
+    args:
+      - { experiment_id: sec-a-pi-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-b-pi-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-c-pi-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-d-pi-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-e-pi-hy4-20261209, phase: test, metric: score_mean }
+  - op: mean
+    args:
+      - { experiment_id: sec-a-codex-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-b-codex-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-c-codex-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-d-codex-hy4-20261209, phase: test, metric: score_mean }
+      - { experiment_id: sec-e-codex-hy4-20261209, phase: test, metric: score_mean }

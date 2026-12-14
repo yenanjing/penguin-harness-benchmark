@@ -1,0 +1,100 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-001-dabstep_real_fees_1681
+  time: null
+  score: 0.00
+  cost: 0.0064
+  duration_ms: 704113
+  n_input_tokens: 255
+  n_cache_tokens: 263104
+  n_output_tokens: 590
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-008-fdabench_app_sentiment_xsource_hard_v2
+  time: null
+  score: 100.00
+  cost: 0.0063
+  duration_ms: 662336
+  n_input_tokens: 440
+  n_cache_tokens: 291520
+  n_output_tokens: 69
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-004-finlongdocqa_interest_expense_sensitivity_screen_hard
+  time: null
+  score: 0.00
+  cost: 0.0027
+  duration_ms: 288535
+  n_input_tokens: 776
+  n_cache_tokens: 98112
+  n_output_tokens: 464
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-007-harveylab_reps_diligence_discrepancy_hard
+  time: null
+  score: 0.00
+  cost: 0.0017
+  duration_ms: 460023
+  n_input_tokens: 262
+  n_cache_tokens: 49216
+  n_output_tokens: 503
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-009-longda_nscg_telework_hard
+  time: null
+  score: 100.00
+  cost: 0.0062
+  duration_ms: 899457
+  n_input_tokens: 173
+  n_cache_tokens: 268224
+  n_output_tokens: 314
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-002-multihiertt_global_products_atoi_share_hard
+  time: null
+  score: 100.00
+  cost: 0.0016
+  duration_ms: 335961
+  n_input_tokens: 544
+  n_cache_tokens: 68800
+  n_output_tokens: 127
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-005-prepbench_loyalty_tier_normalization_hard
+  time: null
+  score: 0.00
+  cost: 0.0049
+  duration_ms: 597178
+  n_input_tokens: 134
+  n_cache_tokens: 196416
+  n_output_tokens: 556
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-010-spider2lite_f1_overtake_audit_hard
+  time: null
+  score: 0.00
+  cost: 0.002
+  duration_ms: 542775
+  n_input_tokens: 218
+  n_cache_tokens: 81088
+  n_output_tokens: 181
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-006-spreadsheetbench_working_paper_transpose_hard
+  time: null
+  score: 0.00
+  cost: 0.0007
+  duration_ms: 273862
+  n_input_tokens: 195
+  n_cache_tokens: 20736
+  n_output_tokens: 169
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-003-workspacebench_taobao_permissions_hard
+  time: null
+  score: 0.00
+  cost: 0.0011
+  duration_ms: 225155
+  n_input_tokens: 552
+  n_cache_tokens: 28160
+  n_output_tokens: 421

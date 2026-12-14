@@ -1,0 +1,100 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-009-certified-sparse-regression
+  time: null
+  score: 0.00
+  cost: 0.0653
+  duration_ms: 359941
+  n_input_tokens: 1191620
+  n_cache_tokens: 1155712
+  n_output_tokens: 19584
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-002-clinical-metadata-recovery
+  time: null
+  score: 0.00
+  cost: 0.0242
+  duration_ms: 197495
+  n_input_tokens: 331543
+  n_cache_tokens: 310080
+  n_output_tokens: 6493
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-007-foraging-cognitive-model
+  time: null
+  score: null
+  cost: null
+  duration_ms: 122556
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-006-guided-wave-localization
+  time: null
+  score: 0.00
+  cost: 0.1147
+  duration_ms: 431159
+  n_input_tokens: 1906509
+  n_cache_tokens: 1804224
+  n_output_tokens: 25067
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-008-linked-cell-suppression
+  time: null
+  score: 0.00
+  cost: 0.0
+  duration_ms: 145067
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-003-mri-harmonization
+  time: null
+  score: 0.00
+  cost: 0.071
+  duration_ms: 278653
+  n_input_tokens: 1025001
+  n_cache_tokens: 952256
+  n_output_tokens: 15093
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-010-neo-orbit-determination
+  time: null
+  score: null
+  cost: null
+  duration_ms: 138774
+  n_input_tokens: null
+  n_cache_tokens: null
+  n_output_tokens: null
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-004-sparse-network-assimilation
+  time: null
+  score: 0.00
+  cost: 0.0899
+  duration_ms: 346661
+  n_input_tokens: 1424623
+  n_cache_tokens: 1341696
+  n_output_tokens: 19888
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-001-variable-star-vetting
+  time: null
+  score: 0.00
+  cost: 0.1389
+  duration_ms: 562197
+  n_input_tokens: 2141645
+  n_cache_tokens: 1994624
+  n_output_tokens: 25811
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-005-virtual-baseline-localization
+  time: null
+  score: 0.00
+  cost: 0.0468
+  duration_ms: 284929
+  n_input_tokens: 877628
+  n_cache_tokens: 843968
+  n_output_tokens: 11152
