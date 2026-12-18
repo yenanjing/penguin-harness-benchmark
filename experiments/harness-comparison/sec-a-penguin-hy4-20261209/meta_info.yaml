@@ -1,16 +1,29 @@
 experiment_id: sec-a-penguin-hy4-20261209
 status: published
-submit_time: '2026-12-14T21:32:19Z'
+submit_time: '2026-12-18T21:20:23Z'
 harness_name: PenguinHarness
-harness_version: 0.2.17
+harness_version: 0.2.13
 model_name: hy4
 model_provider: hunyuan
-thinking_level: high
+thinking_level: max
 test_data:
 - penguinharness-benchmark-sec-a
+author:
+  name: Prism-Shadow
+  homepage: https://github.com/Prism-Shadow
 notes: >-
   Model: hy4, called via the standard OpenAI-compatible
-  chat/completions and responses APIs; reasoning_effort=high requested per call.
-  Costs use the MMSP catalog TokenDance hy4 rates ($0.428571/M input,
-  $0.021429/M cached input, $1.285714/M output, checked 2026-12-09).
-  Token counts come from harness session logs where available; null otherwise.
+  chat/completions and responses APIs; reasoning_effort=max requested per
+  call. Three attempts per task, run with the official per-section
+  job.yaml timeout caps. Trials were scored per the benchmark scoring
+  rules: a trial counts when the verifier produced a reward, and
+  failed or timed-out trials keep their verifier reward together with
+  an error_reason. Trials that failed before execution due to a
+  configuration error (unsupported hosted tool, missing environment
+  variable) were not scored and were re-run. Where more than three
+  valid trials exist, three distinct repetition batches were taken in
+  completion order without selecting on score. Costs use the MMSP
+  catalog TokenDance hy4 rates ($0.428571/M input, $0.021429/M cached
+  input, $1.285714/M output, checked 2026-12-09). Token counts come
+  from harness session logs; trials that errored before any usage was
+  recorded carry 0 tokens.

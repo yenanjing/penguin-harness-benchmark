@@ -1,0 +1,101 @@
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-001-sales-501-multi-hop-lookup
+  time: '2026-12-17T13:20:30Z'
+  score: 100.00
+  cost: 0.0665
+  duration_ms: 577956
+  n_input_tokens: 1219532
+  n_cache_tokens: 1148032
+  n_output_tokens: 8743
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-002-sales-504-recency-selection
+  time: '2026-12-17T13:15:11Z'
+  score: 0.00
+  cost: 0.0363
+  duration_ms: 500327
+  n_input_tokens: 400585
+  n_cache_tokens: 348160
+  n_output_tokens: 4988
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-003-marketing-1040-budget-reallocation
+  time: '2026-12-17T13:10:52Z'
+  score: 0.00
+  cost: 0.0164
+  duration_ms: 241645
+  n_input_tokens: 142248
+  n_cache_tokens: 122112
+  n_output_tokens: 4018
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-004-operations-1323-access-request-validation
+  time: '2026-12-17T13:14:25Z'
+  score: 100.00
+  cost: 0.0306
+  duration_ms: 454290
+  n_input_tokens: 325713
+  n_cache_tokens: 288640
+  n_output_tokens: 6654
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-005-support-1511-helpscout-customer-merge
+  time: '2026-12-17T13:29:13Z'
+  score: 100.00
+  cost: 0.1082
+  duration_ms: 963407
+  n_input_tokens: 2336797
+  n_cache_tokens: 2249216
+  n_output_tokens: 17477
+  error_reason: 'agent_timeout'
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-006-finance-4020-tax-prep-summary
+  time: '2026-12-17T13:13:09Z'
+  score: 100.00
+  cost: 0.0347
+  duration_ms: 378352
+  n_input_tokens: 323470
+  n_cache_tokens: 283968
+  n_output_tokens: 9122
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-007-hr-5066-intern-program-coordination
+  time: '2026-12-17T13:15:27Z'
+  score: 100.00
+  cost: 0.0551
+  duration_ms: 516196
+  n_input_tokens: 755349
+  n_cache_tokens: 697088
+  n_output_tokens: 11833
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-008-marketing-1011-ad-performance-review
+  time: '2026-12-17T13:15:30Z'
+  score: 0.00
+  cost: 0.0577
+  duration_ms: 519009
+  n_input_tokens: 1051458
+  n_cache_tokens: 998976
+  n_output_tokens: 10749
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-009-operations-1271-twilio-facilities-emergency
+  time: '2026-12-17T13:15:55Z'
+  score: 0.00
+  cost: 0.0431
+  duration_ms: 543929
+  n_input_tokens: 692664
+  n_cache_tokens: 651648
+  n_output_tokens: 9010
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-c
+    task_id: CASE-010-operations-1386-hazmat-shipping-compliance
+  time: '2026-12-17T13:13:39Z'
+  score: 100.00
+  cost: 0.0272
+  duration_ms: 408046
+  n_input_tokens: 354796
+  n_cache_tokens: 322304
+  n_output_tokens: 4945

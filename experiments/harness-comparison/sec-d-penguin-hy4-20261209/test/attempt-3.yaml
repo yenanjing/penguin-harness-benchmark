@@ -1,100 +1,100 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
-    task_id: CASE-009-certified-sparse-regression
-  time: null
-  score: null
-  cost: null
-  duration_ms: 18625
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+    task_id: CASE-001-variable-star-vetting
+  time: '2026-12-17T09:45:22Z'
+  score: 0.00
+  cost: 0.2782
+  duration_ms: 1938387
+  n_input_tokens: 4067578
+  n_cache_tokens: 3892416
+  n_output_tokens: 93149
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-002-clinical-metadata-recovery
-  time: null
-  score: null
-  cost: null
-  duration_ms: 23978
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-d
-    task_id: CASE-007-foraging-cognitive-model
-  time: null
-  score: null
-  cost: null
-  duration_ms: 92358
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-d
-    task_id: CASE-006-guided-wave-localization
-  time: null
-  score: null
-  cost: null
-  duration_ms: 19023
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-d
-    task_id: CASE-008-linked-cell-suppression
-  time: null
-  score: null
-  cost: null
-  duration_ms: 11587
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-17T08:31:42Z'
+  score: 0.00
+  cost: 0.1839
+  duration_ms: 2058021
+  n_input_tokens: 3722706
+  n_cache_tokens: 3624256
+  n_output_tokens: 49801
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-003-mri-harmonization
-  time: null
-  score: null
-  cost: null
-  duration_ms: 11182
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-d
-    task_id: CASE-010-neo-orbit-determination
-  time: null
-  score: null
-  cost: null
-  duration_ms: 108998
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-17T09:13:03Z'
+  score: 0.00
+  cost: 0.2223
+  duration_ms: 2112898
+  n_input_tokens: 4656304
+  n_cache_tokens: 4546624
+  n_output_tokens: 60594
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-004-sparse-network-assimilation
-  time: null
-  score: null
-  cost: null
-  duration_ms: 14859
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-d
-    task_id: CASE-001-variable-star-vetting
-  time: null
-  score: null
-  cost: null
-  duration_ms: 38800
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-17T09:21:36Z'
+  score: 0.00
+  cost: 0.1809
+  duration_ms: 2522819
+  n_input_tokens: 3445736
+  n_cache_tokens: 3361088
+  n_output_tokens: 56426
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-005-virtual-baseline-localization
-  time: null
-  score: null
-  cost: null
-  duration_ms: 15361
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-17T09:55:19Z'
+  score: 0.00
+  cost: 0.3244
+  duration_ms: 2286487
+  n_input_tokens: 7485614
+  n_cache_tokens: 7342656
+  n_output_tokens: 82275
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-006-guided-wave-localization
+  time: '2026-12-17T04:16:27Z'
+  score: 0.00
+  cost: 0.3274
+  duration_ms: 2398742
+  n_input_tokens: 7231330
+  n_cache_tokens: 7091328
+  n_output_tokens: 89782
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-007-foraging-cognitive-model
+  time: '2026-12-17T08:39:05Z'
+  score: 0.00
+  cost: 0.1488
+  duration_ms: 2500892
+  n_input_tokens: 2941668
+  n_cache_tokens: 2862016
+  n_output_tokens: 41445
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-008-linked-cell-suppression
+  time: '2026-12-17T10:50:05Z'
+  score: 0.00
+  cost: 0.3224
+  duration_ms: 8302659
+  n_input_tokens: 6621448
+  n_cache_tokens: 6474944
+  n_output_tokens: 94012
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-009-certified-sparse-regression
+  time: '2026-12-17T04:03:55Z'
+  score: 0.00
+  cost: 0.1934
+  duration_ms: 2476874
+  n_input_tokens: 3868836
+  n_cache_tokens: 3780224
+  n_output_tokens: 57845
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-d
+    task_id: CASE-010-neo-orbit-determination
+  time: '2026-12-17T04:11:34Z'
+  score: 0.00
+  cost: 0.4066
+  duration_ms: 2330480
+  n_input_tokens: 8669913
+  n_cache_tokens: 8454528
+  n_output_tokens: 103550

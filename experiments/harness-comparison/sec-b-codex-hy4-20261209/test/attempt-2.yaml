@@ -1,100 +1,100 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
-    task_id: CASE-008-bandit-interprocedural-taint-checks
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21154
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-b
-    task_id: CASE-003-dateutil-rfc5545-timezone-interop
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21677
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-b
-    task_id: CASE-007-etree-xml-diff-patch
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21711
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+    task_id: CASE-001-prometheus-typed-label-sorting
+  time: '2026-12-18T08:57:17Z'
+  score: 100.00
+  cost: 0.3448
+  duration_ms: 1121927
+  n_input_tokens: 9013973
+  n_cache_tokens: 8870208
+  n_output_tokens: 72394
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-002-expr-try-catch-errors
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21821
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-18T08:29:01Z'
+  score: 100.00
+  cost: 0.6332
+  duration_ms: 1300255
+  n_input_tokens: 15826133
+  n_cache_tokens: 15355904
+  n_output_tokens: 79798
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-003-dateutil-rfc5545-timezone-interop
+  time: '2026-12-18T08:50:11Z'
+  score: 100.00
+  cost: 0.3594
+  duration_ms: 695832
+  n_input_tokens: 6823138
+  n_cache_tokens: 6484416
+  n_output_tokens: 58583
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-004-httpx-streaming-json-iteration
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21810
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-b
-    task_id: CASE-006-katex-multicolumn-array-spans
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21467
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-b
-    task_id: CASE-009-kysely-window-grouping-helpers
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21686
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-b
-    task_id: CASE-010-pest-character-class-coalescing
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21566
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-b
-    task_id: CASE-001-prometheus-typed-label-sorting
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21627
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-18T08:51:54Z'
+  score: 100.00
+  cost: 0.2977
+  duration_ms: 799504
+  n_input_tokens: 6904016
+  n_cache_tokens: 6709696
+  n_output_tokens: 54979
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-005-superjson-error-stack-serialization
-  time: null
-  score: null
-  cost: null
-  duration_ms: 21129
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-18T08:38:32Z'
+  score: 0.00
+  cost: 0.2316
+  duration_ms: 958976
+  n_input_tokens: 4864318
+  n_cache_tokens: 4758720
+  n_output_tokens: 65635
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-006-katex-multicolumn-array-spans
+  time: '2026-12-18T08:25:53Z'
+  score: 100.00
+  cost: 0.4546
+  duration_ms: 1047890
+  n_input_tokens: 11516600
+  n_cache_tokens: 11223488
+  n_output_tokens: 68828
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-007-etree-xml-diff-patch
+  time: '2026-12-18T08:08:48Z'
+  score: 100.00
+  cost: 0.2651
+  duration_ms: 732526
+  n_input_tokens: 4152647
+  n_cache_tokens: 3937472
+  n_output_tokens: 68809
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-008-bandit-interprocedural-taint-checks
+  time: '2026-12-18T08:56:20Z'
+  score: 100.00
+  cost: 0.3796
+  duration_ms: 1064835
+  n_input_tokens: 10684613
+  n_cache_tokens: 10537344
+  n_output_tokens: 70517
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-009-kysely-window-grouping-helpers
+  time: '2026-12-18T08:28:48Z'
+  score: 100.00
+  cost: 0.3279
+  duration_ms: 1200006
+  n_input_tokens: 9395886
+  n_cache_tokens: 9254784
+  n_output_tokens: 53713
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-b
+    task_id: CASE-010-pest-character-class-coalescing
+  time: '2026-12-18T08:22:33Z'
+  score: 0.00
+  cost: 0.3034
+  duration_ms: 804255
+  n_input_tokens: 7716670
+  n_cache_tokens: 7564224
+  n_output_tokens: 59064

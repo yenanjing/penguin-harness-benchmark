@@ -1,100 +1,100 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
-    task_id: CASE-003-bun-sourcemap-leak
-  time: null
+    task_id: CASE-001-music-harmony
+  time: '2026-12-18T13:42:09Z'
   score: 0.00
-  cost: null
-  duration_ms: 105573
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-e
-    task_id: CASE-009-cargo-flight-dispatch
-  time: null
-  score: 0.00
-  cost: null
-  duration_ms: 122943
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-e
-    task_id: CASE-008-embedding-drift-monitor
-  time: null
-  score: 0.00
-  cost: null
-  duration_ms: 185118
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-e
-    task_id: CASE-005-foodstuff-beta-activity
-  time: null
-  score: 0.00
-  cost: null
-  duration_ms: 123637
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-e
-    task_id: CASE-010-freecad-platform-drawing
-  time: null
-  score: 0.00
-  cost: null
-  duration_ms: 223378
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  cost: 0.1567
+  duration_ms: 739642
+  n_input_tokens: 112305
+  n_cache_tokens: 4400832
+  n_output_tokens: 48533
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-002-html-js-filter
-  time: null
+  time: '2026-12-18T13:38:15Z'
   score: 0.00
-  cost: null
-  duration_ms: 135337
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  cost: 0.1197
+  duration_ms: 624821
+  n_input_tokens: 139766
+  n_cache_tokens: 2858240
+  n_output_tokens: 45446
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
-    task_id: CASE-001-music-harmony
-  time: null
+    task_id: CASE-003-bun-sourcemap-leak
+  time: '2026-12-18T13:29:49Z'
   score: 0.00
-  cost: null
-  duration_ms: 124762
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  cost: 0.1635
+  duration_ms: 692476
+  n_input_tokens: 222673
+  n_cache_tokens: 4682624
+  n_output_tokens: 49150
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-004-mvcc-lsm-compaction
-  time: null
+  time: '2026-12-18T13:48:34Z'
+  score: 100.00
+  cost: 0.0207
+  duration_ms: 618538
+  n_input_tokens: 22642
+  n_cache_tokens: 337728
+  n_output_tokens: 10461
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-005-foodstuff-beta-activity
+  time: '2026-12-18T13:27:51Z'
   score: 0.00
-  cost: null
-  duration_ms: 435456
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  cost: 0.1004
+  duration_ms: 574047
+  n_input_tokens: 96172
+  n_cache_tokens: 1565184
+  n_output_tokens: 51990
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-006-protein-autointerp-disulfide
-  time: null
-  score: 0.00
-  cost: null
-  duration_ms: 128476
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  time: '2026-12-18T14:01:00Z'
+  score: 100.00
+  cost: 0.1587
+  duration_ms: 1327012
+  n_input_tokens: 100504
+  n_cache_tokens: 4290688
+  n_output_tokens: 51914
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
-  time: null
+  time: '2026-12-18T14:00:24Z'
   score: 0.00
-  cost: null
-  duration_ms: 203198
-  n_input_tokens: null
-  n_cache_tokens: null
-  n_output_tokens: null
+  cost: 0.3962
+  duration_ms: 1095064
+  n_input_tokens: 356282
+  n_cache_tokens: 16167744
+  n_output_tokens: 38716
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-008-embedding-drift-monitor
+  time: '2026-12-18T11:18:36Z'
+  score: 100.00
+  cost: 0.0559
+  duration_ms: 773579
+  n_input_tokens: 53011
+  n_cache_tokens: 1138048
+  n_output_tokens: 24512
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-009-cargo-flight-dispatch
+  time: '2026-12-18T13:24:40Z'
+  score: 0.00
+  cost: 0.0695
+  duration_ms: 382924
+  n_input_tokens: 56342
+  n_cache_tokens: 1297600
+  n_output_tokens: 32433
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-e
+    task_id: CASE-010-freecad-platform-drawing
+  time: '2026-12-18T13:44:37Z'
+  score: 0.00
+  cost: 0.4129
+  duration_ms: 1197182
+  n_input_tokens: 272090
+  n_cache_tokens: 13275776
+  n_output_tokens: 99897

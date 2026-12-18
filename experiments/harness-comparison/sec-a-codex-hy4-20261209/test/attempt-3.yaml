@@ -1,100 +1,100 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-a
     task_id: CASE-001-dabstep_real_fees_1681
-  time: null
+  time: '2026-12-18T16:26:23Z'
   score: 100.00
-  cost: 0.1475
-  duration_ms: 270300
-  n_input_tokens: 1145920
-  n_cache_tokens: 900160
-  n_output_tokens: 17792
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-a
-    task_id: CASE-008-fdabench_app_sentiment_xsource_hard_v2
-  time: null
-  score: 100.00
-  cost: 0.0141
-  duration_ms: 93149
-  n_input_tokens: 176404
-  n_cache_tokens: 163200
-  n_output_tokens: 3858
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-a
-    task_id: CASE-004-finlongdocqa_interest_expense_sensitivity_screen_hard
-  time: null
-  score: 0.00
-  cost: 0.1773
-  duration_ms: 333539
-  n_input_tokens: 2290575
-  n_cache_tokens: 2042624
-  n_output_tokens: 21191
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-a
-    task_id: CASE-007-harveylab_reps_diligence_discrepancy_hard
-  time: null
-  score: 0.00
-  cost: 0.2307
-  duration_ms: 508383
-  n_input_tokens: 3674828
-  n_cache_tokens: 3445376
-  n_output_tokens: 45507
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-a
-    task_id: CASE-009-longda_nscg_telework_hard
-  time: null
-  score: 100.00
-  cost: 0.0208
-  duration_ms: 117187
-  n_input_tokens: 304252
-  n_cache_tokens: 280512
-  n_output_tokens: 3608
+  cost: 0.0609
+  duration_ms: 424471
+  n_input_tokens: 1011781
+  n_cache_tokens: 956480
+  n_output_tokens: 12965
 - source:
   - benchmark_id: penguinharness-benchmark-sec-a
     task_id: CASE-002-multihiertt_global_products_atoi_share_hard
-  time: null
+  time: '2026-12-18T16:22:52Z'
   score: 0.00
-  cost: 0.0205
-  duration_ms: 113015
-  n_input_tokens: 196247
-  n_cache_tokens: 172288
-  n_output_tokens: 5089
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-a
-    task_id: CASE-005-prepbench_loyalty_tier_normalization_hard
-  time: null
-  score: 100.00
-  cost: 0.0316
-  duration_ms: 167083
-  n_input_tokens: 240438
-  n_cache_tokens: 213504
-  n_output_tokens: 12061
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-a
-    task_id: CASE-010-spider2lite_f1_overtake_audit_hard
-  time: null
-  score: 100.00
-  cost: 0.0706
-  duration_ms: 404476
-  n_input_tokens: 1177563
-  n_cache_tokens: 1138816
-  n_output_tokens: 23049
-- source:
-  - benchmark_id: penguinharness-benchmark-sec-a
-    task_id: CASE-006-spreadsheetbench_working_paper_transpose_hard
-  time: null
-  score: 100.00
-  cost: 0.0688
-  duration_ms: 332715
-  n_input_tokens: 899030
-  n_cache_tokens: 841344
-  n_output_tokens: 20223
+  cost: 0.0238
+  duration_ms: 214404
+  n_input_tokens: 199136
+  n_cache_tokens: 173760
+  n_output_tokens: 7189
 - source:
   - benchmark_id: penguinharness-benchmark-sec-a
     task_id: CASE-003-workspacebench_taobao_permissions_hard
-  time: null
+  time: '2026-12-18T16:35:06Z'
   score: 0.00
-  cost: 0.0751
-  duration_ms: 258134
-  n_input_tokens: 857406
-  n_cache_tokens: 798848
-  n_output_tokens: 25549
+  cost: 0.0583
+  duration_ms: 418411
+  n_input_tokens: 478666
+  n_cache_tokens: 430272
+  n_output_tokens: 22061
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-004-finlongdocqa_interest_expense_sensitivity_screen_hard
+  time: '2026-12-18T16:41:54Z'
+  score: 0.00
+  cost: 0.1259
+  duration_ms: 461828
+  n_input_tokens: 2849664
+  n_cache_tokens: 2754368
+  n_output_tokens: 20241
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-005-prepbench_loyalty_tier_normalization_hard
+  time: '2026-12-18T16:34:12Z'
+  score: 100.00
+  cost: 0.0341
+  duration_ms: 314102
+  n_input_tokens: 255479
+  n_cache_tokens: 233536
+  n_output_tokens: 15333
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-006-spreadsheetbench_working_paper_transpose_hard
+  time: '2026-12-18T16:28:07Z'
+  score: 100.00
+  cost: 0.0655
+  duration_ms: 528780
+  n_input_tokens: 1009409
+  n_cache_tokens: 958848
+  n_output_tokens: 18132
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-007-harveylab_reps_diligence_discrepancy_hard
+  time: '2026-12-18T16:37:08Z'
+  score: 0.00
+  cost: 0.1948
+  duration_ms: 1069961
+  n_input_tokens: 2752807
+  n_cache_tokens: 2598528
+  n_output_tokens: 56777
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-008-fdabench_app_sentiment_xsource_hard_v2
+  time: '2026-12-18T16:24:51Z'
+  score: 100.00
+  cost: 0.0138
+  duration_ms: 118811
+  n_input_tokens: 143956
+  n_cache_tokens: 129728
+  n_output_tokens: 3854
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-009-longda_nscg_telework_hard
+  time: '2026-12-18T16:28:58Z'
+  score: 100.00
+  cost: 0.0222
+  duration_ms: 155418
+  n_input_tokens: 315087
+  n_cache_tokens: 288896
+  n_output_tokens: 3696
+- source:
+  - benchmark_id: penguinharness-benchmark-sec-a
+    task_id: CASE-010-spider2lite_f1_overtake_audit_hard
+  time: '2026-12-18T18:06:12Z'
+  score: 100.00
+  cost: 0.043
+  duration_ms: 415510
+  n_input_tokens: 552480
+  n_cache_tokens: 520384
+  n_output_tokens: 14103
