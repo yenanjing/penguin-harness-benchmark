@@ -3,9 +3,9 @@
     task_id: CASE-001-dabstep_real_fees_1681
   time: '2026-12-18T12:57:41Z'
   score: 100.00
-  cost: 0.0187
+  cost: 0.0367
   duration_ms: 186208
-  n_input_tokens: 41851
+  n_input_tokens: 581499
   n_cache_tokens: 539648
   n_output_tokens: 5584
 - source:
@@ -13,9 +13,9 @@
     task_id: CASE-002-multihiertt_global_products_atoi_share_hard
   time: '2026-12-18T13:00:28Z'
   score: 0.00
-  cost: 0.0061
+  cost: 0.0106
   duration_ms: 148294
-  n_input_tokens: 10534
+  n_input_tokens: 158950
   n_cache_tokens: 148416
   n_output_tokens: 2291
 - source:
@@ -23,9 +23,9 @@
     task_id: CASE-003-workspacebench_taobao_permissions_hard
   time: '2026-12-18T12:55:36Z'
   score: 0.00
-  cost: 0.0279
+  cost: 0.0486
   duration_ms: 226083
-  n_input_tokens: 48356
+  n_input_tokens: 577444
   n_cache_tokens: 529088
   n_output_tokens: 12843
 - source:
@@ -33,9 +33,9 @@
     task_id: CASE-004-finlongdocqa_interest_expense_sensitivity_screen_hard
   time: '2026-12-18T13:02:31Z'
   score: 0.00
-  cost: 0.1352
+  cost: 0.2714
   duration_ms: 289453
-  n_input_tokens: 317802
+  n_input_tokens: 4915754
   n_cache_tokens: 4597952
   n_output_tokens: 28532
 - source:
@@ -43,9 +43,9 @@
     task_id: CASE-005-prepbench_loyalty_tier_normalization_hard
   time: '2026-12-18T12:54:36Z'
   score: 100.00
-  cost: 0.0077
+  cost: 0.0113
   duration_ms: 165524
-  n_input_tokens: 8437
+  n_input_tokens: 126069
   n_cache_tokens: 117632
   n_output_tokens: 4034
 - source:
@@ -53,9 +53,9 @@
     task_id: CASE-006-spreadsheetbench_working_paper_transpose_hard
   time: '2026-12-18T13:01:12Z'
   score: 100.00
-  cost: 0.0318
+  cost: 0.0472
   duration_ms: 396277
-  n_input_tokens: 36016
+  n_input_tokens: 832368
   n_cache_tokens: 796352
   n_output_tokens: 11449
 - source:
@@ -63,9 +63,9 @@
     task_id: CASE-007-harveylab_reps_diligence_discrepancy_hard
   time: '2026-12-18T12:58:00Z'
   score: 100.00
-  cost: 0.0658
+  cost: 0.1077
   duration_ms: 369823
-  n_input_tokens: 97860
+  n_input_tokens: 1132100
   n_cache_tokens: 1034240
   n_output_tokens: 33932
 - source:
@@ -73,9 +73,9 @@
     task_id: CASE-008-fdabench_app_sentiment_xsource_hard_v2
   time: '2026-12-18T13:02:37Z'
   score: 100.00
-  cost: 0.0029
+  cost: 0.0037
   duration_ms: 128108
-  n_input_tokens: 1849
+  n_input_tokens: 79929
   n_cache_tokens: 78080
   n_output_tokens: 988
 - source:
@@ -83,9 +83,9 @@
     task_id: CASE-009-longda_nscg_telework_hard
   time: '2026-12-18T12:54:35Z'
   score: 100.00
-  cost: 0.0081
+  cost: 0.0152
   duration_ms: 164889
-  n_input_tokens: 16516
+  n_input_tokens: 238084
   n_cache_tokens: 221568
   n_output_tokens: 2627
 - source:
@@ -93,8 +93,8 @@
     task_id: CASE-010-spider2lite_f1_overtake_audit_hard
   time: '2026-12-18T13:05:23Z'
   score: 100.00
-  cost: 0.0196
+  cost: 0.0272
   duration_ms: 586257
-  n_input_tokens: 17793
+  n_input_tokens: 404673
   n_cache_tokens: 386880
   n_output_tokens: 8764

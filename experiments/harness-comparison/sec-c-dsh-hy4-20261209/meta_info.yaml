@@ -1,5 +1,5 @@
 experiment_id: sec-c-dsh-hy4-20261209
-status: published
+status: draft
 submit_time: '2026-12-18T21:20:23Z'
 harness_name: DeepSeek Harness
 harness_version: 0.2.1-rc.2
@@ -11,19 +11,30 @@ test_data:
 author:
   name: Prism-Shadow
   homepage: https://github.com/Prism-Shadow
-notes: >-
-  Model: hy4, called via the standard OpenAI-compatible
-  chat/completions and responses APIs; reasoning_effort=max requested per
-  call. Three attempts per task, run with the official per-section
-  job.yaml timeout caps. Trials were scored per the benchmark scoring
-  rules: a trial counts when the verifier produced a reward, and
-  failed or timed-out trials keep their verifier reward together with
-  an error_reason. Trials that failed before execution due to a
-  configuration error (unsupported hosted tool, missing environment
-  variable) were not scored and were re-run. Where more than three
-  valid trials exist, three distinct repetition batches were taken in
-  completion order without selecting on score. Costs use the MMSP
-  catalog TokenDance hy4 rates ($0.428571/M input, $0.021429/M cached
-  input, $1.285714/M output, checked 2026-12-09). Token counts come
-  from harness session logs; trials that errored before any usage was
-  recorded carry 0 tokens.
+harness_setting:
+  harbor_version: 0.23.0
+  grader_benchmark: penguinharness-benchmark-sec-c
+  grader_version: 0.1.3
+  grader_commit: 5f818bb120c6d4cd8a88ff0e5ccf4717daa44214
+  verifier: Harbor 0.23.0 verifier
+  dataset_source: AutomationBench v1.0.6@4a8e1061254004d9dac807054eed33fad7d1ff14
+  reasoning_effort: max
+  n_concurrent_trials: 8
+  agent_setup_timeout_multiplier: 2.5
+  agent_timeout_multiplier: 1
+  adapter: dsh_harbor:DshAgent (local Harbor agent)
+  dsh_agent_py_sha256: ed980952de741093072d4dd9ac80d98852ed81c3d67fda149ab5a2dcc5194c9c
+  dsh_run_sh_sha256: e5024e1550015f90e365791e0ce9d5e266b088399dc13d8496f420fe83137bc0
+  dsh_settings_yaml_sha256: a94cc0793d6691f280acad8afc848c0ecdd134a14d932fa86e40e0bb3c744f82
+  reasoning_flag: --ak effort=max
+  reasoning_evidence: trial result metadata records effort=max
+  run_timeout: 10m
+  rerun_command: |-
+    OPENAI_BASE_URL=<OpenAI-compatible endpoint> OPENAI_API_KEY=<key> \
+      PYTHONPATH=<dsh adapter dir> harbor run -p <sec-c-task-data>/tasks \
+      -a dsh_harbor:DshAgent -m openai/hy4 --ak effort=max --ak run_timeout=10m \
+      -k 1 -n 8 --agent-setup-timeout-multiplier 2.5 --agent-timeout-multiplier 1 -y
+notes: |-
+  Harness/agent: dsh_harbor:DshAgent local Harbor agent adapter running DeepSeek Harness 0.2.1-rc.2 (dsh_agent.py sha256 ed980952de741093072d4dd9ac80d98852ed81c3d67fda149ab5a2dcc5194c9c; dsh-run.sh sha256 e5024e1550015f90e365791e0ce9d5e266b088399dc13d8496f420fe83137bc0; dsh-settings.yaml sha256 a94cc0793d6691f280acad8afc848c0ecdd134a14d932fa86e40e0bb3c744f82). Effective reasoning level: max, requested with --ak effort=max and recorded as effort=max in every trial's result metadata; an auxiliary session-title LLM call uses reasoningEffort=off and is not the evaluated agent. Grader: Harbor 0.23.0 verifier with benchmark package penguinharness-benchmark-sec-c version 0.1.3 (last_update 2026-11-27T05:56:02Z), source commit 5f818bb120c6d4cd8a88ff0e5ccf4717daa44214.
+
+  Model: hy4, called via the standard OpenAI-compatible chat/completions and responses APIs. Three attempts per task, run with the official per-section job.yaml timeout caps. Trials were scored per the benchmark scoring rules: a trial counts when the verifier produced a reward, and failed or timed-out trials keep their verifier reward together with an error_reason. Trials that failed before execution due to a configuration error (unsupported hosted tool, missing environment variable) were not scored and were re-run. Where more than three valid trials exist, three distinct repetition batches were taken in completion order without selecting on score. Costs use the MMSP catalog TokenDance hy4 rates ($0.428571/M input, $0.021429/M cached input, $1.285714/M output, checked 2026-12-09). Token counts come from harness session logs; n_input_tokens is total input including cached tokens per RFC-0002 and n_cache_tokens is the cached subset; trials that errored before any usage was recorded carry 0 tokens. DeepSeek Harness session logs report uncached input and cached input separately (inputTokens and cacheReadTokens); n_input_tokens is inputTokens + cacheReadTokens, so n_cache_tokens <= n_input_tokens for every record, and cost is computed from uncached input = n_input_tokens - n_cache_tokens. Adapter, grader, reasoning-flag, per-section caps and rerun command are recorded in harness_setting.

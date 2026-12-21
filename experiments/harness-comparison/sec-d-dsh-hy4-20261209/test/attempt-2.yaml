@@ -3,9 +3,9 @@
     task_id: CASE-001-variable-star-vetting
   time: '2026-12-18T15:17:07Z'
   score: 0.00
-  cost: 0.4204
+  cost: 0.5617
   duration_ms: 2098068
-  n_input_tokens: 329747
+  n_input_tokens: 14117139
   n_cache_tokens: 13787392
   n_output_tokens: 97192
 - source:
@@ -13,9 +13,9 @@
     task_id: CASE-002-clinical-metadata-recovery
   time: '2026-12-18T14:00:13Z'
   score: 0.00
-  cost: 0.0278
+  cost: 0.0412
   duration_ms: 2516730
-  n_input_tokens: 31304
+  n_input_tokens: 669128
   n_cache_tokens: 637824
   n_output_tokens: 10989
 - source:
@@ -23,9 +23,9 @@
     task_id: CASE-003-mri-harmonization
   time: '2026-12-18T14:42:09Z'
   score: 0.00
-  cost: 0.2598
+  cost: 0.346
   duration_ms: 2517058
-  n_input_tokens: 201169
+  n_input_tokens: 8469393
   n_cache_tokens: 8268224
   n_output_tokens: 64228
 - source:
@@ -33,9 +33,9 @@
     task_id: CASE-004-sparse-network-assimilation
   time: '2026-12-18T14:42:51Z'
   score: 0.00
-  cost: 0.2206
+  cost: 0.2815
   duration_ms: 2545979
-  n_input_tokens: 142180
+  n_input_tokens: 6327460
   n_cache_tokens: 6185280
   n_output_tokens: 68464
 - source:
@@ -43,9 +43,9 @@
     task_id: CASE-005-virtual-baseline-localization
   time: '2026-12-18T15:24:40Z'
   score: 0.00
-  cost: 0.0845
+  cost: 0.1098
   duration_ms: 2520850
-  n_input_tokens: 58934
+  n_input_tokens: 1776310
   n_cache_tokens: 1717376
   n_output_tokens: 37109
 - source:
@@ -53,9 +53,9 @@
     task_id: CASE-006-guided-wave-localization
   time: '2026-12-18T14:00:10Z'
   score: 0.00
-  cost: 0.1514
+  cost: 0.1859
   duration_ms: 2513224
-  n_input_tokens: 80483
+  n_input_tokens: 4036387
   n_cache_tokens: 3955904
   n_output_tokens: 51847
 - source:
@@ -63,9 +63,9 @@
     task_id: CASE-007-foraging-cognitive-model
   time: '2026-12-18T14:00:25Z'
   score: 0.00
-  cost: 0.046
+  cost: 0.0628
   duration_ms: 2527739
-  n_input_tokens: 39269
+  n_input_tokens: 963301
   n_cache_tokens: 924032
   n_output_tokens: 20374
 - source:
@@ -73,9 +73,9 @@
     task_id: CASE-008-linked-cell-suppression
   time: '2026-12-18T15:16:09Z'
   score: 0.00
-  cost: 0.1386
+  cost: 0.1713
   duration_ms: 2572772
-  n_input_tokens: 76239
+  n_input_tokens: 3679887
   n_cache_tokens: 3603648
   n_output_tokens: 47745
 - source:
@@ -83,9 +83,9 @@
     task_id: CASE-009-certified-sparse-regression
   time: '2026-12-18T14:00:12Z'
   score: 0.00
-  cost: 0.0884
+  cost: 0.112
   duration_ms: 2515496
-  n_input_tokens: 55050
+  n_input_tokens: 1979402
   n_cache_tokens: 1924352
   n_output_tokens: 36668
 - source:
@@ -93,8 +93,8 @@
     task_id: CASE-010-neo-orbit-determination
   time: '2026-12-18T14:42:39Z'
   score: 0.00
-  cost: 0.1116
+  cost: 0.1531
   duration_ms: 2545376
-  n_input_tokens: 96811
+  n_input_tokens: 3094571
   n_cache_tokens: 2997760
   n_output_tokens: 36851

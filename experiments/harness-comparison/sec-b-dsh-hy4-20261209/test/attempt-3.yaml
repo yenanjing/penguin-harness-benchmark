@@ -3,9 +3,9 @@
     task_id: CASE-001-prometheus-typed-label-sorting
   time: '2026-12-18T13:24:11Z'
   score: 100.00
-  cost: 0.1539
+  cost: 0.2282
   duration_ms: 1190321
-  n_input_tokens: 173470
+  n_input_tokens: 5248286
   n_cache_tokens: 5074816
   n_output_tokens: 35090
 - source:
@@ -13,9 +13,9 @@
     task_id: CASE-002-expr-try-catch-errors
   time: '2026-12-18T13:46:14Z'
   score: 100.00
-  cost: 0.875
+  cost: 1.1428
   duration_ms: 1623277
-  n_input_tokens: 624817
+  n_input_tokens: 36168305
   n_cache_tokens: 35543488
   n_output_tokens: 88133
 - source:
@@ -23,9 +23,9 @@
     task_id: CASE-003-dateutil-rfc5545-timezone-interop
   time: '2026-12-18T13:04:21Z'
   score: 0.00
-  cost: 0.2135
+  cost: 0.3468
   duration_ms: 751086
-  n_input_tokens: 311020
+  n_input_tokens: 7642796
   n_cache_tokens: 7331776
   n_output_tokens: 43832
   error_reason: 'agent_nonzero_exit'
@@ -34,9 +34,9 @@
     task_id: CASE-004-httpx-streaming-json-iteration
   time: '2026-12-18T13:28:12Z'
   score: 0.00
-  cost: 0.3235
+  cost: 0.466
   duration_ms: 899010
-  n_input_tokens: 332468
+  n_input_tokens: 11885172
   n_cache_tokens: 11552704
   n_output_tokens: 59042
 - source:
@@ -44,9 +44,9 @@
     task_id: CASE-005-superjson-error-stack-serialization
   time: '2026-12-18T13:04:35Z'
   score: 100.00
-  cost: 0.2675
+  cost: 0.4209
   duration_ms: 764951
-  n_input_tokens: 357737
+  n_input_tokens: 9396713
   n_cache_tokens: 9038976
   n_output_tokens: 57437
 - source:
@@ -54,9 +54,9 @@
     task_id: CASE-006-katex-multicolumn-array-spans
   time: '2026-12-18T13:06:37Z'
   score: 100.00
-  cost: 0.3528
+  cost: 0.5299
   duration_ms: 887423
-  n_input_tokens: 413398
+  n_input_tokens: 13972822
   n_cache_tokens: 13559424
   n_output_tokens: 48370
 - source:
@@ -64,9 +64,9 @@
     task_id: CASE-007-etree-xml-diff-patch
   time: '2026-12-18T13:13:13Z'
   score: 0.00
-  cost: 0.0908
+  cost: 0.1487
   duration_ms: 395533
-  n_input_tokens: 134928
+  n_input_tokens: 2747344
   n_cache_tokens: 2612416
   n_output_tokens: 27116
 - source:
@@ -74,9 +74,9 @@
     task_id: CASE-008-bandit-interprocedural-taint-checks
   time: '2026-12-18T13:19:11Z'
   score: 100.00
-  cost: 0.2528
+  cost: 0.3752
   duration_ms: 875548
-  n_input_tokens: 285541
+  n_input_tokens: 9213797
   n_cache_tokens: 8928256
   n_output_tokens: 47853
 - source:
@@ -84,9 +84,9 @@
     task_id: CASE-009-kysely-window-grouping-helpers
   time: '2026-12-18T13:43:28Z'
   score: 0.00
-  cost: 0.2383
+  cost: 0.3332
   duration_ms: 916400
-  n_input_tokens: 221294
+  n_input_tokens: 8869230
   n_cache_tokens: 8647936
   n_output_tokens: 41242
 - source:
@@ -94,8 +94,8 @@
     task_id: CASE-010-pest-character-class-coalescing
   time: '2026-12-18T13:36:32Z'
   score: 0.00
-  cost: 0.1726
+  cost: 0.2825
   duration_ms: 740705
-  n_input_tokens: 256516
+  n_input_tokens: 6033476
   n_cache_tokens: 5776960
   n_output_tokens: 37956
