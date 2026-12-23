@@ -1,102 +1,103 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-001-variable-star-vetting
-  time: '2026-12-17T08:41:44Z'
-  score: 0.00
-  cost: 0.3086
-  duration_ms: 7686977
-  n_input_tokens: 5720924
-  n_cache_tokens: 5506304
-  n_output_tokens: 76737
+  time: '2026-12-23T08:48:20Z'
+  score: 100.00
+  cost: 0.3247
+  duration_ms: 2395234
+  n_input_tokens: 6029140
+  n_cache_tokens: 5812352
+  n_output_tokens: 83417
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-002-clinical-metadata-recovery
-  time: '2026-12-17T16:29:29Z'
+  time: '2026-12-23T08:04:22Z'
   score: 0.00
-  cost: 0.3971
-  duration_ms: 14298033
-  n_input_tokens: 7336446
-  n_cache_tokens: 6988160
-  n_output_tokens: 76272
+  cost: 0.0103
+  duration_ms: 73668
+  n_input_tokens: 49615
+  n_cache_tokens: 36480
+  n_output_tokens: 3060
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-003-mri-harmonization
-  time: '2026-12-16T11:26:40Z'
+  time: '2026-12-23T08:07:34Z'
   score: 0.00
-  cost: 0.034
-  duration_ms: 207989
-  n_input_tokens: 291411
-  n_cache_tokens: 255552
-  n_output_tokens: 10241
+  cost: 0.0268
+  duration_ms: 92688
+  n_input_tokens: 348283
+  n_cache_tokens: 321344
+  n_output_tokens: 6532
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-004-sparse-network-assimilation
-  time: '2026-12-16T11:52:27Z'
+  time: '2026-12-23T08:53:17Z'
   score: 0.00
-  cost: 0.189
-  duration_ms: 1937573
-  n_input_tokens: 3452719
-  n_cache_tokens: 3363008
-  n_output_tokens: 61074
+  cost: 0.1053
+  duration_ms: 2700101
+  n_input_tokens: 1553990
+  n_cache_tokens: 1499456
+  n_output_tokens: 38744
+  error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-005-virtual-baseline-localization
-  time: '2026-12-16T11:27:09Z'
+  time: '2026-12-23T08:54:24Z'
   score: 0.00
-  cost: 0.0411
-  duration_ms: 420439
-  n_input_tokens: 446875
-  n_cache_tokens: 413120
-  n_output_tokens: 13805
+  cost: 0.0329
+  duration_ms: 2700032
+  n_input_tokens: 221189
+  n_cache_tokens: 196608
+  n_output_tokens: 14087
+  error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-006-guided-wave-localization
-  time: '2026-12-17T09:01:19Z'
+  time: '2026-12-23T08:04:24Z'
   score: 0.00
-  cost: 0.5847
-  duration_ms: 8861414
-  n_input_tokens: 9786665
-  n_cache_tokens: 9437696
-  n_output_tokens: 181182
+  cost: 0.0106
+  duration_ms: 72422
+  n_input_tokens: 58345
+  n_cache_tokens: 46336
+  n_output_tokens: 3451
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-007-foraging-cognitive-model
-  time: '2026-12-17T16:36:36Z'
+  time: '2026-12-23T08:05:10Z'
   score: 0.00
-  cost: 0.3889
-  duration_ms: 15420863
-  n_input_tokens: 6236919
-  n_cache_tokens: 5933504
-  n_output_tokens: 102462
+  cost: 0.0053
+  duration_ms: 40330
+  n_input_tokens: 20301
+  n_cache_tokens: 13184
+  n_output_tokens: 1521
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-008-linked-cell-suppression
-  time: '2026-12-17T12:17:42Z'
+  time: '2026-12-23T08:08:24Z'
   score: 0.00
-  cost: 0.4341
-  duration_ms: 17763594
-  n_input_tokens: 7727072
-  n_cache_tokens: 7485504
-  n_output_tokens: 132365
+  cost: 0.0228
+  duration_ms: 120318
+  n_input_tokens: 169976
+  n_cache_tokens: 154368
+  n_output_tokens: 9957
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-009-certified-sparse-regression
-  time: '2026-12-17T08:33:49Z'
+  time: '2026-12-23T08:48:40Z'
   score: 0.00
-  cost: 0.1261
-  duration_ms: 4330507
-  n_input_tokens: 1341989
-  n_cache_tokens: 1269632
-  n_output_tokens: 52772
-  error_reason: 'agent_nonzero_exit'
+  cost: 0.1028
+  duration_ms: 2700001
+  n_input_tokens: 1054165
+  n_cache_tokens: 960064
+  n_output_tokens: 32602
+  error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-010-neo-orbit-determination
-  time: '2026-12-17T09:56:07Z'
+  time: '2026-12-23T08:07:23Z'
   score: 0.00
-  cost: 0.0341
-  duration_ms: 817081
-  n_input_tokens: 219027
-  n_cache_tokens: 188480
-  n_output_tokens: 13232
-  error_reason: 'agent_nonzero_exit'
+  cost: 0.0219
+  duration_ms: 70831
+  n_input_tokens: 106736
+  n_cache_tokens: 73408
+  n_output_tokens: 4671

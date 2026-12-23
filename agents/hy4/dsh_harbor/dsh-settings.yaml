@@ -1,0 +1,37 @@
+# dsh settings.yaml: route the headless profile at the OpenAI-compatible
+# gateway (hy4). Rendered by dsh_agent.py install(); placeholders
+# below are replaced before upload.
+llm-pi-ai:
+  providers:
+    custom-endpoint:
+      displayName: Custom OpenAI-compatible endpoint
+      apiKeyEnv: OPENAI_API_KEY
+      api: {{ api }}
+      baseURL: {{ base_url }}
+      retryPolicy:
+        mode: normal
+        maxRetries: 10
+        backoff:
+          initialDelayMs: 1000
+          maxDelayMs: 30000
+          jitterRatio: 0.1
+      compat:
+        supportsDeveloperRole: false
+        maxTokensField: max_tokens
+        supportsReasoningEffort: true
+      models:
+      - id: {{ model }}
+        name: {{ model }}
+        contextWindow: 1000000
+        maxTokens: {{ max_tokens }}
+        reasoningEfforts:
+          'off': none
+          low: low
+          medium: medium
+          high: high
+          xhigh: xhigh
+          max: max
+agent-default-model:
+  provider: custom-endpoint
+  model: {{ model }}
+  reasoningEffort: {{ effort }}

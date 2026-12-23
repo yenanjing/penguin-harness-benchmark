@@ -1,102 +1,101 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-001-music-harmony
-  time: '2026-12-17T09:08:49Z'
+  time: '2026-12-23T08:44:37Z'
   score: 0.00
-  cost: 0.2587
-  duration_ms: 2489006
-  n_input_tokens: 3179554
-  n_cache_tokens: 2987520
-  n_output_tokens: 87422
+  cost: 0.0494
+  duration_ms: 245753
+  n_input_tokens: 200701
+  n_cache_tokens: 167360
+  n_output_tokens: 24482
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-002-html-js-filter
-  time: '2026-12-17T09:38:46Z'
+  time: '2026-12-23T09:09:57Z'
   score: 100.00
-  cost: 0.3475
-  duration_ms: 4286302
-  n_input_tokens: 5135982
-  n_cache_tokens: 4941056
-  n_output_tokens: 122916
+  cost: 0.3271
+  duration_ms: 1565655
+  n_input_tokens: 5869876
+  n_cache_tokens: 5706944
+  n_output_tokens: 104973
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-003-bun-sourcemap-leak
-  time: '2026-12-17T09:14:36Z'
+  time: '2026-12-23T08:53:33Z'
   score: 0.00
-  cost: 0.1975
-  duration_ms: 1818096
-  n_input_tokens: 3562198
-  n_cache_tokens: 3470336
-  n_output_tokens: 65157
+  cost: 0.223
+  duration_ms: 480960
+  n_input_tokens: 2385503
+  n_cache_tokens: 2149312
+  n_output_tokens: 58919
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-004-mvcc-lsm-compaction
-  time: '2026-12-17T09:34:27Z'
-  score: 100.00
-  cost: 0.0672
-  duration_ms: 1538698
-  n_input_tokens: 640387
-  n_cache_tokens: 599040
-  n_output_tokens: 28524
+  time: '2026-12-23T09:08:46Z'
+  score: 0.00
+  cost: 0.1097
+  duration_ms: 546102
+  n_input_tokens: 1272066
+  n_cache_tokens: 1211840
+  n_output_tokens: 45072
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-005-foodstuff-beta-activity
-  time: '2026-12-17T08:44:18Z'
+  time: '2026-12-23T08:45:54Z'
   score: 0.00
-  cost: 0.0831
-  duration_ms: 1018692
-  n_input_tokens: 682718
-  n_cache_tokens: 625152
-  n_output_tokens: 34990
+  cost: 0.0787
+  duration_ms: 332969
+  n_input_tokens: 690883
+  n_cache_tokens: 636096
+  n_output_tokens: 32334
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-006-protein-autointerp-disulfide
-  time: '2026-12-17T08:46:14Z'
-  score: 0.00
-  cost: 0.0379
-  duration_ms: 1134168
-  n_input_tokens: 472379
-  n_cache_tokens: 434752
-  n_output_tokens: 9689
-  error_reason: 'network_connection_error'
+  time: '2026-12-23T09:10:07Z'
+  score: 100.00
+  cost: 0.1937
+  duration_ms: 1783792
+  n_input_tokens: 3759575
+  n_cache_tokens: 3607552
+  n_output_tokens: 39864
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
-  time: '2026-12-17T09:50:40Z'
+  time: '2026-12-23T09:10:53Z'
   score: 0.00
-  cost: 0.3108
-  duration_ms: 5000411
-  n_input_tokens: 7479220
-  n_cache_tokens: 7235264
-  n_output_tokens: 39816
+  cost: 0.2654
+  duration_ms: 1800006
+  n_input_tokens: 5467304
+  n_cache_tokens: 5203072
+  n_output_tokens: 31631
+  error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-008-embedding-drift-monitor
-  time: '2026-12-17T09:26:43Z'
+  time: '2026-12-23T09:02:08Z'
   score: 100.00
-  cost: 0.1896
-  duration_ms: 2428863
-  n_input_tokens: 3353685
-  n_cache_tokens: 3255808
-  n_output_tokens: 60573
+  cost: 0.1779
+  duration_ms: 828989
+  n_input_tokens: 2829893
+  n_cache_tokens: 2740864
+  n_output_tokens: 63013
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-009-cargo-flight-dispatch
-  time: '2026-12-17T10:10:23Z'
+  time: '2026-12-23T09:07:27Z'
   score: 0.00
-  cost: 0.0158
-  duration_ms: 427828
-  n_input_tokens: 51426
-  n_cache_tokens: 36800
-  n_output_tokens: 6783
-  error_reason: 'agent_nonzero_exit'
+  cost: 0.0807
+  duration_ms: 263726
+  n_input_tokens: 727026
+  n_cache_tokens: 673216
+  n_output_tokens: 33613
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-010-freecad-platform-drawing
-  time: '2026-12-17T09:30:39Z'
+  time: '2026-12-23T09:07:26Z'
   score: 0.00
-  cost: 0.4468
-  duration_ms: 3799512
-  n_input_tokens: 8476618
-  n_cache_tokens: 8176640
-  n_output_tokens: 111207
+  cost: 0.4376
+  duration_ms: 1603262
+  n_input_tokens: 7833903
+  n_cache_tokens: 7419776
+  n_output_tokens: 78655

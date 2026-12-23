@@ -1,0 +1,31 @@
+diff --git a/agents/penguin_agent/agent.py b/agents/penguin_agent/agent.py
+index 7297706..4eca491 100644
+--- a/agents/penguin_agent/agent.py
++++ b/agents/penguin_agent/agent.py
+@@ -588,6 +588,10 @@ class PenguinAgent(BaseInstalledAgent):
+         await self.ensure_system_dependencies(environment, ("curl", "xz", "tar", "ca_certificates"))
+         await self.exec_as_root(environment, command=f"mkdir -p {PREFIX}/bin && chmod 755 {PREFIX}")
+         await environment.upload_file(ASSETS / "node_install.sh", str(PREFIX / "node_install.sh"))
++        # hy4_mmsp_pin_058: ship the compatible mmsp tarball (see pin comment below).
++        await environment.upload_file(
++            ASSETS / "prismshadow-mmsp-0.5.8.tgz", str(PREFIX / "prismshadow-mmsp-0.5.8.tgz")
++        )
+         await self.exec_as_root(
+             environment,
+             command=(
+@@ -607,6 +611,15 @@ class PenguinAgent(BaseInstalledAgent):
+                 f"npm install --global --prefix {NPM_PREFIX} --ignore-scripts --no-audit "
+                 f"--no-fund --no-update-notifier --loglevel=error --cache {PREFIX}/npm-cache "
+                 f"{registry}{package} && rm -rf {PREFIX}/npm-cache && "
++                # hy4_mmsp_pin_058: penguin-cli 0.2.17 expects the pre-0.5.9 mmsp
++                # tool_call arguments contract (object). "^0.5.6" now resolves to
++                # 0.5.13 whose arguments is a JSON string, so penguin-core 0.2.17's
++                # JSON.stringify(done.arguments) double-encodes every tool call and
++                # the dispatcher reports "Arguments received: none". Pin 0.5.8.
++                f"MMSP_DIR={NPM_PREFIX}/lib/node_modules/{PACKAGE}/node_modules/@prismshadow/mmsp && "
++                f"rm -rf $MMSP_DIR && mkdir -p $MMSP_DIR && "
++                f"tar -xzf {PREFIX}/prismshadow-mmsp-0.5.8.tgz -C $MMSP_DIR --strip-components=1 && "
++                "grep -q '\"version\": \"0.5.8\"' $MMSP_DIR/package.json && "
+                 f"cat > {PENGUIN_BIN} <<'SHIM'\n"
+                 "#!/bin/sh\n"
+                 f'exec {NODE_DIR}/bin/node {NPM_PREFIX}/lib/node_modules/{PACKAGE}/dist/penguin.js "$@"\n'

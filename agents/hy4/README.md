@@ -1,0 +1,48 @@
+# hy4 harness comparison assets
+
+Supporting sources for the `hy4` cross-harness comparison in
+`experiments/harness-comparison/sec-{a..e}-{penguin,dsh,pi,codex}-hy4-20261209`.
+
+## Adapters and local patches
+
+| Harness | Path | Description | sha256 |
+| --- | --- | --- | --- |
+| Codex | `codex/codex_agent.py` | `codex_agent:Hy4Codex`, a local subclass of Harbor 0.23.0's installed Codex agent (routes the model through a custom OpenAI-compatible Responses provider, disables web search) | `12b44881b15dc33788c50fd8d8f9b93f26602b6f768d32b1e80c1aa17801ab42` |
+| DeepSeek Harness | `dsh_harbor/dsh_agent.py` | `dsh_harbor:DshAgent` local Harbor agent adapter | `3466b9c761de20f2898a2981669fcc9cdb0f849c0b3bbd432aba5482ce0e7ec2` |
+| DeepSeek Harness | `dsh_harbor/dsh-run.sh` | container-side shot runner | `e5024e1550015f90e365791e0ce9d5e266b088399dc13d8496f420fe83137bc0` |
+| DeepSeek Harness | `dsh_harbor/dsh-settings.yaml` | headless profile template (`reasoningEfforts` includes `max`) | `e6f71d00bf3912052fe1ee23fdce06792426a7875a0e656393f551430c65921e` |
+| DeepSeek Harness | `dsh_harbor/dsh-install.sh` | container-side installer | `46d57ab69ac0879a1a7620e63818e0df8b1e8f85ec70fc3e12c967338cda4fe6` |
+| DeepSeek Harness | `dsh_harbor/__init__.py` | package export | `f6f25b968cd98c703a4b405e2e3a02324b90c2c930c06c22917876e7213f1f4f` |
+| Pi | `patches/harbor_pi_thinking_max.patch` | patch for Harbor 0.23.0 `src/harbor/agents/installed/pi.py`: accepts `thinking=max` and declares `reasoning: true` / `thinkingLevelMap` in the generated `models.json` | `be15d5d94bad97282e38250354f4772a3d815434a1540c501a66dee8de863023` |
+| PenguinHarness | `patches/penguin_agent_hy4_mmsp_pin_058.patch` | patch for `agents/penguin_agent/agent.py` at adapter commit `8a507af0329fed8f9a1baf44d1364b438340c78a`: uploads and pins `@prismshadow/mmsp` to 0.5.8 | `fdf7d10564cfe0176097becbdf9059fe83c4ebfc91f4682dfb94c2384d0185b2` |
+
+The `dsh_harbor/` files are the deployed adapter files with one internal gateway
+name removed from comments (`dsh_agent.py`, `dsh-settings.yaml`); no executable
+code differs. The file hashes in `meta_info.yaml` refer to these copies.
+
+## Reasoning-level evidence
+
+`evidence/max-evidence-<harness>.jsonl` contains one redacted record per scored
+trial (150 per harness, 600 total). Each line is JSON with:
+
+- `harness`, `section`, `task`, `attempt`, `job`, `trial`
+- `artifact`: path of the artifact relative to the trial directory
+- `field`: field checked inside that artifact
+- `value`: recorded reasoning level (`max` in all 600 records)
+- `artifact_sha256`: sha256 of the artifact file the value was read from
+- `line` (Pi and Codex session JSONL records only)
+
+Fields per harness:
+
+- PenguinHarness: `result.json` -> `agent_result.metadata.thinking`
+- DeepSeek Harness: `result.json` -> `agent_result.metadata.effort`
+- Pi: `<artifact>` session JSONL `thinking_level_change.thinkingLevel`
+- Codex: `<artifact>` rollout JSONL `turn_context.payload.collaboration_mode.settings.reasoning_effort`
+
+No API keys, endpoints, hosts or provider account details are included.
+
+## Reproduction
+
+Each experiment's `meta_info.yaml` records `harness_setting.rerun_command`,
+the per-section time budget (`override_timeout_sec`, `override_setup_timeout_sec`),
+`n_concurrent_trials`, versions and model settings.

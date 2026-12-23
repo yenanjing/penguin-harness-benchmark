@@ -1,101 +1,101 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-001-music-harmony
-  time: '2026-12-17T07:52:44Z'
+  time: '2026-12-23T08:07:22Z'
   score: 0.00
-  cost: 0.3376
-  duration_ms: 4746911
-  n_input_tokens: 5468010
-  n_cache_tokens: 5239040
-  n_output_tokens: 98965
+  cost: 0.0241
+  duration_ms: 105340
+  n_input_tokens: 266905
+  n_cache_tokens: 244736
+  n_output_tokens: 7237
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-002-html-js-filter
-  time: '2026-12-16T11:30:29Z'
+  time: '2026-12-23T08:04:19Z'
   score: 0.00
-  cost: 0.0659
-  duration_ms: 620059
-  n_input_tokens: 169646
-  n_cache_tokens: 126528
-  n_output_tokens: 34803
+  cost: 0.0055
+  duration_ms: 55487
+  n_input_tokens: 21937
+  n_cache_tokens: 17728
+  n_output_tokens: 2544
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-003-bun-sourcemap-leak
-  time: '2026-12-17T07:12:55Z'
+  time: '2026-12-23T08:14:09Z'
   score: 0.00
-  cost: 0.2454
-  duration_ms: 2357691
-  n_input_tokens: 3603351
-  n_cache_tokens: 3459968
-  n_output_tokens: 85403
+  cost: 0.2165
+  duration_ms: 648651
+  n_input_tokens: 3695340
+  n_cache_tokens: 3590848
+  n_output_tokens: 73693
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-004-mvcc-lsm-compaction
-  time: '2026-12-16T11:32:02Z'
+  time: '2026-12-23T08:14:03Z'
   score: 0.00
-  cost: 0.0384
-  duration_ms: 713480
-  n_input_tokens: 63296
-  n_cache_tokens: 36928
-  n_output_tokens: 20464
+  cost: 0.0304
+  duration_ms: 175532
+  n_input_tokens: 25800
+  n_cache_tokens: 14784
+  n_output_tokens: 19734
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-005-foodstuff-beta-activity
-  time: '2026-12-16T11:28:23Z'
+  time: '2026-12-23T08:13:40Z'
   score: 0.00
-  cost: 0.0084
-  duration_ms: 117358
-  n_input_tokens: 32354
-  n_cache_tokens: 23744
-  n_output_tokens: 3255
+  cost: 0.1496
+  duration_ms: 635826
+  n_input_tokens: 1869420
+  n_cache_tokens: 1697856
+  n_output_tokens: 30844
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-006-protein-autointerp-disulfide
-  time: '2026-12-16T11:52:12Z'
+  time: '2026-12-23T08:07:24Z'
   score: 0.00
-  cost: 0.1008
-  duration_ms: 1517523
-  n_input_tokens: 1476550
-  n_cache_tokens: 1415488
-  n_output_tokens: 34458
+  cost: 0.0135
+  duration_ms: 117758
+  n_input_tokens: 97871
+  n_cache_tokens: 86720
+  n_output_tokens: 5306
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
-  time: '2026-12-16T11:26:55Z'
+  time: '2026-12-23T08:38:36Z'
   score: 0.00
-  cost: 0.0241
-  duration_ms: 255788
-  n_input_tokens: 309612
-  n_cache_tokens: 277184
-  n_output_tokens: 3327
+  cost: 0.6429
+  duration_ms: 1800047
+  n_input_tokens: 12609979
+  n_cache_tokens: 11882112
+  n_output_tokens: 59391
+  error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-008-embedding-drift-monitor
-  time: '2026-12-16T11:41:17Z'
+  time: '2026-12-23T08:31:55Z'
   score: 100.00
-  cost: 0.1162
-  duration_ms: 1268444
-  n_input_tokens: 1544669
-  n_cache_tokens: 1480768
-  n_output_tokens: 44390
+  cost: 0.2488
+  duration_ms: 1681682
+  n_input_tokens: 5103602
+  n_cache_tokens: 4995392
+  n_output_tokens: 74202
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-009-cargo-flight-dispatch
-  time: '2026-12-16T11:26:25Z'
+  time: '2026-12-23T08:04:29Z'
   score: 0.00
-  cost: 0.079
-  duration_ms: 376235
-  n_input_tokens: 425583
-  n_cache_tokens: 374656
-  n_output_tokens: 38237
+  cost: 0.0091
+  duration_ms: 52181
+  n_input_tokens: 16442
+  n_cache_tokens: 10048
+  n_output_tokens: 4795
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-010-freecad-platform-drawing
-  time: '2026-12-17T07:52:45Z'
+  time: '2026-12-23T08:04:21Z'
   score: 0.00
-  cost: 0.0386
-  duration_ms: 842481
-  n_input_tokens: 511571
-  n_cache_tokens: 460992
-  n_output_tokens: 5465
-  error_reason: 'agent_nonzero_exit'
+  cost: 0.0112
+  duration_ms: 66083
+  n_input_tokens: 76324
+  n_cache_tokens: 62208
+  n_output_tokens: 2944

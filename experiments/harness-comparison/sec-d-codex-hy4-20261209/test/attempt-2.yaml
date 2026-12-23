@@ -1,106 +1,108 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-001-variable-star-vetting
-  time: '2026-12-18T07:50:51Z'
+  time: '2026-12-23T09:36:02Z'
   score: 0.00
-  cost: 0.244
-  duration_ms: 2853034
-  n_input_tokens: 5346987
-  n_cache_tokens: 5211456
-  n_output_tokens: 57734
+  cost: 0.3543
+  duration_ms: 1436421
+  n_input_tokens: 8540724
+  n_cache_tokens: 8353280
+  n_output_tokens: 73848
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-002-clinical-metadata-recovery
   time: '2026-12-18T17:49:46Z'
   score: 100.00
-  cost: 0.2615
-  duration_ms: 2667881
-  n_input_tokens: 5961023
-  n_cache_tokens: 5833856
-  n_output_tokens: 63755
+  cost: 0.0
+  duration_ms: 2616692
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-003-mri-harmonization
   time: '2026-12-18T17:51:08Z'
   score: 0.00
-  cost: 0.2879
-  duration_ms: 2750550
-  n_input_tokens: 6892130
-  n_cache_tokens: 6747712
-  n_output_tokens: 63343
+  cost: 0.0
+  duration_ms: 2700234
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
   error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-004-sparse-network-assimilation
-  time: '2026-12-18T14:06:51Z'
-  score: 100.00
-  cost: 2.309
-  duration_ms: 25412658
-  n_input_tokens: 70235128
-  n_cache_tokens: 69294272
-  n_output_tokens: 327324
+  time: '2026-12-23T09:57:05Z'
+  score: 0.00
+  cost: 0.1464
+  duration_ms: 2700232
+  n_input_tokens: 2683272
+  n_cache_tokens: 2613568
+  n_output_tokens: 47106
+  error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-005-virtual-baseline-localization
   time: '2026-12-18T18:37:04Z'
   score: 0.00
-  cost: 0.4134
-  duration_ms: 2755620
-  n_input_tokens: 10487825
-  n_cache_tokens: 10309312
-  n_output_tokens: 90210
+  cost: 0.0
+  duration_ms: 2700223
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
   error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-006-guided-wave-localization
-  time: '2026-12-18T09:23:29Z'
+  time: '2026-12-23T09:57:09Z'
   score: 0.00
-  cost: 0.8601
-  duration_ms: 8411292
-  n_input_tokens: 26995404
-  n_cache_tokens: 26760640
-  n_output_tokens: 144671
+  cost: 0.4936
+  duration_ms: 2701006
+  n_input_tokens: 12063337
+  n_cache_tokens: 11866880
+  n_output_tokens: 120664
+  error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-007-foraging-cognitive-model
   time: '2026-12-18T18:35:47Z'
   score: 0.00
-  cost: 0.1951
-  duration_ms: 2761386
-  n_input_tokens: 3981876
-  n_cache_tokens: 3885312
-  n_output_tokens: 54780
+  cost: 0.0
+  duration_ms: 2700245
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
   error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-008-linked-cell-suppression
   time: '2026-12-18T17:52:08Z'
   score: 0.00
-  cost: 0.3182
-  duration_ms: 2810623
-  n_input_tokens: 8968425
-  n_cache_tokens: 8851072
-  n_output_tokens: 60853
+  cost: 0.0
+  duration_ms: 2700222
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
   error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-009-certified-sparse-regression
   time: '2026-12-18T17:05:03Z'
   score: 0.00
-  cost: 0.1812
-  duration_ms: 2753331
-  n_input_tokens: 3185001
-  n_cache_tokens: 3095552
-  n_output_tokens: 59551
+  cost: 0.0
+  duration_ms: 2700529
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
   error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-010-neo-orbit-determination
   time: '2026-12-18T17:51:12Z'
   score: 0.00
-  cost: 0.3606
-  duration_ms: 2753902
-  n_input_tokens: 7613415
-  n_cache_tokens: 7379904
-  n_output_tokens: 79593
+  cost: 0.0
+  duration_ms: 2700228
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
   error_reason: 'agent_timeout'

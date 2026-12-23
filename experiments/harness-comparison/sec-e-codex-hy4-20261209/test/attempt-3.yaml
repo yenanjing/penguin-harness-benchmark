@@ -3,99 +3,99 @@
     task_id: CASE-001-music-harmony
   time: '2026-12-18T17:52:52Z'
   score: 0.00
-  cost: 0.228
-  duration_ms: 1488315
-  n_input_tokens: 3725927
-  n_cache_tokens: 3602688
-  n_output_tokens: 76172
+  cost: 0.0
+  duration_ms: 1441537
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-002-html-js-filter
   time: '2026-12-18T17:55:34Z'
   score: 100.00
-  cost: 0.26
-  duration_ms: 1970470
-  n_input_tokens: 4683318
-  n_cache_tokens: 4563456
-  n_output_tokens: 86195
+  cost: 0.0
+  duration_ms: 1800391
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
   error_reason: 'agent_timeout'
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-003-bun-sourcemap-leak
   time: '2026-12-18T17:21:35Z'
   score: 0.00
-  cost: 0.1622
-  duration_ms: 1045703
-  n_input_tokens: 2102667
-  n_cache_tokens: 2016960
-  n_output_tokens: 63947
+  cost: 0.0
+  duration_ms: 994809
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-004-mvcc-lsm-compaction
   time: '2026-12-18T17:58:07Z'
   score: 100.00
-  cost: 0.0657
-  duration_ms: 914941
-  n_input_tokens: 707071
-  n_cache_tokens: 666112
-  n_output_tokens: 26310
+  cost: 0.0
+  duration_ms: 543598
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-005-foodstuff-beta-activity
-  time: '2026-12-18T09:21:20Z'
+  time: '2026-12-23T09:42:10Z'
   score: 0.00
-  cost: 0.1422
-  duration_ms: 615847
-  n_input_tokens: 2175283
-  n_cache_tokens: 2087808
-  n_output_tokens: 46676
+  cost: 0.1411
+  duration_ms: 548100
+  n_input_tokens: 2572665
+  n_cache_tokens: 2483264
+  n_output_tokens: 38553
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-006-protein-autointerp-disulfide
   time: '2026-12-18T18:11:30Z'
   score: 0.00
-  cost: 0.1308
-  duration_ms: 1196545
-  n_input_tokens: 1579928
-  n_cache_tokens: 1493184
-  n_output_tokens: 47952
+  cost: 0.0
+  duration_ms: 1148381
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
   time: '2026-12-18T18:14:50Z'
   score: 0.00
-  cost: 0.3845
-  duration_ms: 1318047
-  n_input_tokens: 12242054
-  n_cache_tokens: 12056832
-  n_output_tokens: 36376
+  cost: 0.0
+  duration_ms: 1238729
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-008-embedding-drift-monitor
   time: '2026-12-18T17:42:52Z'
   score: 100.00
-  cost: 0.1694
-  duration_ms: 1316930
-  n_input_tokens: 2935566
-  n_cache_tokens: 2835200
-  n_output_tokens: 51015
+  cost: 0.0
+  duration_ms: 1184070
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-009-cargo-flight-dispatch
   time: '2026-12-18T17:22:44Z'
   score: 0.00
-  cost: 0.1391
-  duration_ms: 976591
-  n_input_tokens: 1652314
-  n_cache_tokens: 1563520
-  n_output_tokens: 52504
+  cost: 0.0
+  duration_ms: 927058
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-010-freecad-platform-drawing
   time: '2026-12-18T17:51:33Z'
   score: 0.00
-  cost: 0.2332
-  duration_ms: 1798146
-  n_input_tokens: 5329335
-  n_cache_tokens: 5220736
-  n_output_tokens: 58129
+  cost: 0.0
+  duration_ms: 1742750
+  n_input_tokens: 0
+  n_cache_tokens: 0
+  n_output_tokens: 0

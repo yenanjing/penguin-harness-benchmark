@@ -1,100 +1,100 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-001-prometheus-typed-label-sorting
-  time: '2026-12-18T19:35:50Z'
-  score: 0.00
-  cost: 0.3422
-  duration_ms: 2233692
-  n_input_tokens: 7778778
-  n_cache_tokens: 7577920
-  n_output_tokens: 72936
+  time: '2026-12-23T08:44:12Z'
+  score: 100.00
+  cost: 0.2785
+  duration_ms: 2029982
+  n_input_tokens: 6333784
+  n_cache_tokens: 6187776
+  n_output_tokens: 64843
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-002-expr-try-catch-errors
-  time: '2026-12-16T05:22:18Z'
+  time: '2026-12-23T08:05:59Z'
   score: 0.00
-  cost: 0.5882
-  duration_ms: 1670210
-  n_input_tokens: 12076323
-  n_cache_tokens: 11511232
-  n_output_tokens: 77256
+  cost: 0.0473
+  duration_ms: 70402
+  n_input_tokens: 728629
+  n_cache_tokens: 660288
+  n_output_tokens: 2992
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-003-dateutil-rfc5545-timezone-interop
-  time: '2026-12-16T05:07:57Z'
+  time: '2026-12-23T08:04:46Z'
   score: 0.00
-  cost: 0.3665
-  duration_ms: 809503
-  n_input_tokens: 6174498
-  n_cache_tokens: 5825728
-  n_output_tokens: 71700
+  cost: 0.0398
+  duration_ms: 82108
+  n_input_tokens: 264355
+  n_cache_tokens: 199872
+  n_output_tokens: 6155
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-004-httpx-streaming-json-iteration
-  time: '2026-12-16T05:03:57Z'
-  score: 100.00
-  cost: 0.1603
-  duration_ms: 569427
-  n_input_tokens: 2593073
-  n_cache_tokens: 2460160
-  n_output_tokens: 39397
+  time: '2026-12-23T08:04:35Z'
+  score: 0.00
+  cost: 0.0135
+  duration_ms: 63362
+  n_input_tokens: 65926
+  n_cache_tokens: 52800
+  n_output_tokens: 5242
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-005-superjson-error-stack-serialization
-  time: '2026-12-16T05:26:23Z'
+  time: '2026-12-23T08:24:39Z'
   score: 0.00
-  cost: 0.031
-  duration_ms: 245588
-  n_input_tokens: 84270
-  n_cache_tokens: 69056
-  n_output_tokens: 17863
+  cost: 0.1973
+  duration_ms: 914809
+  n_input_tokens: 4151979
+  n_cache_tokens: 4065728
+  n_output_tokens: 56934
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-006-katex-multicolumn-array-spans
-  time: '2026-12-16T05:16:32Z'
+  time: '2026-12-23T08:21:51Z'
   score: 100.00
-  cost: 0.3235
-  duration_ms: 1096210
-  n_input_tokens: 7601298
-  n_cache_tokens: 7417536
-  n_output_tokens: 66746
+  cost: 0.344
+  duration_ms: 964483
+  n_input_tokens: 6760318
+  n_cache_tokens: 6479808
+  n_output_tokens: 66065
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-007-etree-xml-diff-patch
-  time: '2026-12-16T04:58:16Z'
+  time: '2026-12-23T08:07:44Z'
   score: 0.00
-  cost: 0.0344
-  duration_ms: 228481
-  n_input_tokens: 92546
-  n_cache_tokens: 72000
-  n_output_tokens: 18691
+  cost: 0.0678
+  duration_ms: 262026
+  n_input_tokens: 333232
+  n_cache_tokens: 288192
+  n_output_tokens: 32952
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-008-bandit-interprocedural-taint-checks
-  time: '2026-12-18T18:38:37Z'
-  score: 100.00
-  cost: 0.3841
-  duration_ms: 794323
-  n_input_tokens: 7789307
-  n_cache_tokens: 7445952
-  n_output_tokens: 60220
+  time: '2026-12-23T08:21:35Z'
+  score: 0.00
+  cost: 0.357
+  duration_ms: 730949
+  n_input_tokens: 6215284
+  n_cache_tokens: 5832000
+  n_output_tokens: 52706
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-009-kysely-window-grouping-helpers
-  time: '2026-12-18T19:06:13Z'
+  time: '2026-12-23T08:08:09Z'
   score: 0.00
-  cost: 0.4797
-  duration_ms: 1493910
-  n_input_tokens: 9559347
-  n_cache_tokens: 9105088
-  n_output_tokens: 69916
+  cost: 0.0414
+  duration_ms: 99362
+  n_input_tokens: 686074
+  n_cache_tokens: 635776
+  n_output_tokens: 4825
 - source:
   - benchmark_id: penguinharness-benchmark-sec-b
     task_id: CASE-010-pest-character-class-coalescing
-  time: '2026-12-16T05:30:50Z'
+  time: '2026-12-23T08:07:37Z'
   score: 0.00
-  cost: 0.361
-  duration_ms: 1372822
-  n_input_tokens: 7737356
-  n_cache_tokens: 7446720
-  n_output_tokens: 59768
+  cost: 0.0157
+  duration_ms: 32354
+  n_input_tokens: 149285
+  n_cache_tokens: 120576
+  n_output_tokens: 597
