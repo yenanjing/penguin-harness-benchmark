@@ -11,98 +11,90 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-002-clinical-metadata-recovery
-  time: '2026-12-18T17:49:46Z'
-  score: 100.00
-  cost: 0.2615
-  duration_ms: 2616692
-  n_input_tokens: 5961023
-  n_cache_tokens: 5833856
-  n_output_tokens: 63755
+  time: '2026-12-23T19:13:18Z'
+  score: 0.00
+  cost: 0.3189
+  duration_ms: 1723365
+  n_input_tokens: 6662136
+  n_cache_tokens: 6421632
+  n_output_tokens: 60801
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-003-mri-harmonization
-  time: '2026-12-18T17:51:08Z'
+  time: '2026-12-23T18:42:58Z'
   score: 0.00
-  cost: 0.2879
-  duration_ms: 2700234
-  n_input_tokens: 6892130
-  n_cache_tokens: 6747712
-  n_output_tokens: 63343
-  error_reason: 'agent_timeout'
+  cost: 0.3113
+  duration_ms: 2332163
+  n_input_tokens: 7295851
+  n_cache_tokens: 7140544
+  n_output_tokens: 71329
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-004-sparse-network-assimilation
-  time: '2026-12-23T09:57:05Z'
+  time: '2026-12-23T19:25:17Z'
   score: 0.00
-  cost: 0.1464
-  duration_ms: 2700232
-  n_input_tokens: 2683272
-  n_cache_tokens: 2613568
-  n_output_tokens: 47106
-  error_reason: 'agent_timeout'
+  cost: 0.0989
+  duration_ms: 2431859
+  n_input_tokens: 1450120
+  n_cache_tokens: 1391488
+  n_output_tokens: 34205
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-005-virtual-baseline-localization
-  time: '2026-12-18T18:37:04Z'
+  time: '2026-12-23T19:54:07Z'
   score: 0.00
-  cost: 0.4134
-  duration_ms: 2700223
-  n_input_tokens: 10487825
-  n_cache_tokens: 10309312
-  n_output_tokens: 90210
-  error_reason: 'agent_timeout'
+  cost: 0.3464
+  duration_ms: 2400886
+  n_input_tokens: 8181118
+  n_cache_tokens: 8049024
+  n_output_tokens: 91264
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-006-guided-wave-localization
-  time: '2026-12-23T09:57:09Z'
+  time: '2026-12-23T18:43:54Z'
   score: 0.00
-  cost: 0.4936
-  duration_ms: 2701006
-  n_input_tokens: 12063337
-  n_cache_tokens: 11866880
-  n_output_tokens: 120664
-  error_reason: 'agent_timeout'
+  cost: 0.3222
+  duration_ms: 2400937
+  n_input_tokens: 7658922
+  n_cache_tokens: 7516096
+  n_output_tokens: 77701
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-007-foraging-cognitive-model
-  time: '2026-12-18T18:35:47Z'
+  time: '2026-12-23T19:25:47Z'
   score: 0.00
-  cost: 0.1951
-  duration_ms: 2700245
-  n_input_tokens: 3981876
-  n_cache_tokens: 3885312
-  n_output_tokens: 54780
-  error_reason: 'agent_timeout'
+  cost: 0.4521
+  duration_ms: 2400693
+  n_input_tokens: 11561869
+  n_cache_tokens: 11398400
+  n_output_tokens: 107189
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-008-linked-cell-suppression
-  time: '2026-12-18T17:52:08Z'
+  time: '2026-12-23T18:44:48Z'
   score: 0.00
-  cost: 0.3182
-  duration_ms: 2700222
-  n_input_tokens: 8968425
-  n_cache_tokens: 8851072
-  n_output_tokens: 60853
-  error_reason: 'agent_timeout'
+  cost: 0.3511
+  duration_ms: 2400979
+  n_input_tokens: 9997497
+  n_cache_tokens: 9875776
+  n_output_tokens: 67886
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-009-certified-sparse-regression
-  time: '2026-12-18T17:05:03Z'
+  time: '2026-12-23T18:43:44Z'
   score: 0.00
-  cost: 0.1812
-  duration_ms: 2700529
-  n_input_tokens: 3185001
-  n_cache_tokens: 3095552
-  n_output_tokens: 59551
-  error_reason: 'agent_timeout'
+  cost: 0.1754
+  duration_ms: 2401040
+  n_input_tokens: 3453061
+  n_cache_tokens: 3375488
+  n_output_tokens: 54338
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-010-neo-orbit-determination
-  time: '2026-12-18T17:51:12Z'
+  time: '2026-12-23T19:24:04Z'
   score: 0.00
-  cost: 0.3606
-  duration_ms: 2700228
-  n_input_tokens: 7613415
-  n_cache_tokens: 7379904
-  n_output_tokens: 79593
-  error_reason: 'agent_timeout'
+  cost: 1.177
+  duration_ms: 2400816
+  n_input_tokens: 28811235
+  n_cache_tokens: 27889664
+  n_output_tokens: 143432

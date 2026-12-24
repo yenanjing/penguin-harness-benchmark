@@ -61,13 +61,13 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
-  time: '2026-12-23T09:35:42Z'
+  time: '2026-12-23T19:41:20Z'
   score: 0.00
-  cost: 0.5343
-  duration_ms: 1549441
-  n_input_tokens: 14711146
-  n_cache_tokens: 14303936
-  n_output_tokens: 41428
+  cost: 0.3598
+  duration_ms: 886624
+  n_input_tokens: 8884070
+  n_cache_tokens: 8567616
+  n_output_tokens: 31539
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-008-embedding-drift-monitor

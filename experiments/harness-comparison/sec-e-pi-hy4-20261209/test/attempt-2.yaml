@@ -11,13 +11,13 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-002-html-js-filter
-  time: '2026-12-23T09:09:57Z'
-  score: 100.00
-  cost: 0.3271
-  duration_ms: 1565655
-  n_input_tokens: 5869876
-  n_cache_tokens: 5706944
-  n_output_tokens: 104973
+  time: '2026-12-23T18:09:40Z'
+  score: 0.00
+  cost: 0.0374
+  duration_ms: 178799
+  n_input_tokens: 36338
+  n_cache_tokens: 11584
+  n_output_tokens: 20634
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-003-bun-sourcemap-leak
@@ -51,24 +51,23 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-006-protein-autointerp-disulfide
-  time: '2026-12-23T09:10:07Z'
-  score: 100.00
-  cost: 0.1937
-  duration_ms: 1783792
-  n_input_tokens: 3759575
-  n_cache_tokens: 3607552
-  n_output_tokens: 39864
+  time: '2026-12-23T18:31:40Z'
+  score: 0.00
+  cost: 0.0518
+  duration_ms: 1500875
+  n_input_tokens: 828075
+  n_cache_tokens: 786496
+  n_output_tokens: 13348
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
-  time: '2026-12-23T09:10:53Z'
+  time: '2026-12-23T18:32:08Z'
   score: 0.00
-  cost: 0.2654
-  duration_ms: 1800006
-  n_input_tokens: 5467304
-  n_cache_tokens: 5203072
-  n_output_tokens: 31631
-  error_reason: 'agent_timeout'
+  cost: 0.4413
+  duration_ms: 1500969
+  n_input_tokens: 10688772
+  n_cache_tokens: 10397632
+  n_output_tokens: 72921
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-008-embedding-drift-monitor
@@ -92,10 +91,10 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-010-freecad-platform-drawing
-  time: '2026-12-23T09:07:26Z'
+  time: '2026-12-23T18:28:04Z'
   score: 0.00
-  cost: 0.4376
-  duration_ms: 1603262
-  n_input_tokens: 7833903
-  n_cache_tokens: 7419776
-  n_output_tokens: 78655
+  cost: 0.4921
+  duration_ms: 1275944
+  n_input_tokens: 7940473
+  n_cache_tokens: 7482432
+  n_output_tokens: 105353

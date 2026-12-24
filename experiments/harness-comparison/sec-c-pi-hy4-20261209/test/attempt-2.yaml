@@ -41,13 +41,13 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-c
     task_id: CASE-005-support-1511-helpscout-customer-merge
-  time: '2026-12-17T07:56:28Z'
-  score: 0.00
-  cost: 0.0982
-  duration_ms: 733998
-  n_input_tokens: 2124114
-  n_cache_tokens: 2037632
-  n_output_tokens: 13607
+  time: '2026-12-23T18:05:01Z'
+  score: 100.00
+  cost: 0.1777
+  duration_ms: 516008
+  n_input_tokens: 2459083
+  n_cache_tokens: 2238976
+  n_output_tokens: 27519
 - source:
   - benchmark_id: penguinharness-benchmark-sec-c
     task_id: CASE-006-finance-4020-tax-prep-summary

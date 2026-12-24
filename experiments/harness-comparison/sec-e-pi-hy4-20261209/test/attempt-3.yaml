@@ -51,24 +51,23 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-006-protein-autointerp-disulfide
-  time: '2026-12-23T09:33:45Z'
+  time: '2026-12-23T18:01:31Z'
   score: 0.00
-  cost: 0.1638
-  duration_ms: 1800004
-  n_input_tokens: 2874846
-  n_cache_tokens: 2721024
-  n_output_tokens: 30752
-  error_reason: 'agent_timeout'
+  cost: 0.0763
+  duration_ms: 1500938
+  n_input_tokens: 1025703
+  n_cache_tokens: 970816
+  n_output_tokens: 24889
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
-  time: '2026-12-23T09:14:28Z'
+  time: '2026-12-23T18:01:58Z'
   score: 0.00
-  cost: 0.4162
-  duration_ms: 1606695
-  n_input_tokens: 7919469
-  n_cache_tokens: 7434880
-  n_output_tokens: 38269
+  cost: 0.5912
+  duration_ms: 1501268
+  n_input_tokens: 11610901
+  n_cache_tokens: 11020992
+  n_output_tokens: 79533
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-008-embedding-drift-monitor
@@ -92,10 +91,10 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-010-freecad-platform-drawing
-  time: '2026-12-23T09:14:47Z'
+  time: '2026-12-23T18:01:35Z'
   score: 0.00
-  cost: 0.5394
-  duration_ms: 1666471
-  n_input_tokens: 8729470
-  n_cache_tokens: 8195712
-  n_output_tokens: 105052
+  cost: 0.3573
+  duration_ms: 1501031
+  n_input_tokens: 7314984
+  n_cache_tokens: 7081408
+  n_output_tokens: 82041

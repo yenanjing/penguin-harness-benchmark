@@ -31,25 +31,23 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-004-sparse-network-assimilation
-  time: '2026-12-23T08:53:17Z'
+  time: '2026-12-23T17:03:01Z'
   score: 0.00
-  cost: 0.1053
-  duration_ms: 2700101
-  n_input_tokens: 1553990
-  n_cache_tokens: 1499456
-  n_output_tokens: 38744
-  error_reason: 'agent_timeout'
+  cost: 0.1536
+  duration_ms: 2400721
+  n_input_tokens: 2262144
+  n_cache_tokens: 2179776
+  n_output_tokens: 55703
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-005-virtual-baseline-localization
-  time: '2026-12-23T08:54:24Z'
+  time: '2026-12-23T17:03:15Z'
   score: 0.00
-  cost: 0.0329
-  duration_ms: 2700032
-  n_input_tokens: 221189
-  n_cache_tokens: 196608
-  n_output_tokens: 14087
-  error_reason: 'agent_timeout'
+  cost: 0.273
+  duration_ms: 2400599
+  n_input_tokens: 4643543
+  n_cache_tokens: 4486144
+  n_output_tokens: 85081
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-006-guided-wave-localization
@@ -83,14 +81,13 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-009-certified-sparse-regression
-  time: '2026-12-23T08:48:40Z'
+  time: '2026-12-23T17:02:57Z'
   score: 0.00
-  cost: 0.1028
-  duration_ms: 2700001
-  n_input_tokens: 1054165
-  n_cache_tokens: 960064
-  n_output_tokens: 32602
-  error_reason: 'agent_timeout'
+  cost: 0.095
+  duration_ms: 2400635
+  n_input_tokens: 863038
+  n_cache_tokens: 799040
+  n_output_tokens: 39248
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-010-neo-orbit-determination

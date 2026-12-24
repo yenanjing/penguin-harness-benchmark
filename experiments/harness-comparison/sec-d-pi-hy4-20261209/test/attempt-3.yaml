@@ -1,14 +1,13 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-001-variable-star-vetting
-  time: '2026-12-23T08:53:19Z'
+  time: '2026-12-23T18:46:43Z'
   score: 0.00
-  cost: 0.2069
-  duration_ms: 2700040
-  n_input_tokens: 2821378
-  n_cache_tokens: 2647872
-  n_output_tokens: 58975
-  error_reason: 'agent_timeout'
+  cost: 0.3498
+  duration_ms: 2400867
+  n_input_tokens: 7438558
+  n_cache_tokens: 7203520
+  n_output_tokens: 73655
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-002-clinical-metadata-recovery
@@ -62,44 +61,40 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-007-foraging-cognitive-model
-  time: '2026-12-23T08:53:47Z'
+  time: '2026-12-23T18:47:05Z'
   score: 0.00
-  cost: 0.1499
-  duration_ms: 2700010
-  n_input_tokens: 1949538
-  n_cache_tokens: 1863424
-  n_output_tokens: 56859
-  error_reason: 'agent_timeout'
+  cost: 0.0847
+  duration_ms: 2400672
+  n_input_tokens: 867681
+  n_cache_tokens: 815872
+  n_output_tokens: 35037
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-008-linked-cell-suppression
-  time: '2026-12-23T09:19:27Z'
+  time: '2026-12-23T18:47:49Z'
   score: 0.00
-  cost: 0.1083
-  duration_ms: 2700005
-  n_input_tokens: 1568908
-  n_cache_tokens: 1507200
-  n_output_tokens: 38542
-  error_reason: 'agent_timeout'
+  cost: 0.0579
+  duration_ms: 2400833
+  n_input_tokens: 497528
+  n_cache_tokens: 453888
+  n_output_tokens: 22960
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-009-certified-sparse-regression
-  time: '2026-12-23T08:53:34Z'
+  time: '2026-12-23T18:46:49Z'
   score: 0.00
-  cost: 0.0659
-  duration_ms: 2700001
-  n_input_tokens: 599257
-  n_cache_tokens: 557568
-  n_output_tokens: 28105
-  error_reason: 'agent_timeout'
+  cost: 0.0678
+  duration_ms: 2400724
+  n_input_tokens: 664658
+  n_cache_tokens: 624128
+  n_output_tokens: 28836
 - source:
   - benchmark_id: penguinharness-benchmark-sec-d
     task_id: CASE-010-neo-orbit-determination
-  time: '2026-12-23T11:30:02Z'
+  time: '2026-12-23T19:27:48Z'
   score: 0.00
-  cost: 0.3448
-  duration_ms: 2700010
-  n_input_tokens: 6687654
-  n_cache_tokens: 6464768
-  n_output_tokens: 86143
-  error_reason: 'agent_timeout'
+  cost: 0.1773
+  duration_ms: 2400672
+  n_input_tokens: 3317922
+  n_cache_tokens: 3213504
+  n_output_tokens: 49506

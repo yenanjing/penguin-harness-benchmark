@@ -61,24 +61,23 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-007-vllm-deepseek-streaming
-  time: '2026-12-23T08:38:36Z'
+  time: '2026-12-23T17:47:31Z'
   score: 0.00
-  cost: 0.6429
-  duration_ms: 1800047
-  n_input_tokens: 12609979
-  n_cache_tokens: 11882112
-  n_output_tokens: 59391
-  error_reason: 'agent_timeout'
+  cost: 0.0556
+  duration_ms: 1500791
+  n_input_tokens: 917077
+  n_cache_tokens: 854144
+  n_output_tokens: 7996
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-008-embedding-drift-monitor
-  time: '2026-12-23T08:31:55Z'
+  time: '2026-12-23T17:44:56Z'
   score: 100.00
-  cost: 0.2488
-  duration_ms: 1681682
-  n_input_tokens: 5103602
-  n_cache_tokens: 4995392
-  n_output_tokens: 74202
+  cost: 0.1566
+  duration_ms: 1162304
+  n_input_tokens: 2265705
+  n_cache_tokens: 2184256
+  n_output_tokens: 58211
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-009-cargo-flight-dispatch

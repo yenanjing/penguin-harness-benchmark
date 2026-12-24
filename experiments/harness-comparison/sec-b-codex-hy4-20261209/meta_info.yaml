@@ -25,20 +25,50 @@ harness_setting:
   override_timeout_sec: 2100
   override_setup_timeout_sec: 900
   adapter: codex_agent:Hy4Codex (local subclass of Harbor 0.23.0 Codex agent)
-  codex_agent_py_sha256: 12b44881b15dc33788c50fd8d8f9b93f26602b6f768d32b1e80c1aa17801ab42
+  codex_agent_py_sha256: c4cfac077a8756c5a5fe5bd4ddfd6b0650ef4d683b21bcde056bde6064f513cb
   reasoning_flag: --ak reasoning_effort=max
   reasoning_evidence: 'agents/hy4/evidence/max-evidence-codex.jsonl (value=max in all 150 trials: Codex rollout JSONL reasoning_effort)'
+  run_timeout: 30m
+  rerun_job_config: |
+    agents:
+      - import_path: codex_agent:Hy4Codex
+        model_name: openai/hy4
+        override_timeout_sec: 2100
+        override_setup_timeout_sec: 900
+        kwargs:
+          reasoning_effort: max
+          version: '0.162.1'
+          web_search: disabled
+          run_timeout: '30m'
+          config:
+            model_provider: hy4resp
+            model_providers:
+              hy4resp:
+                name: hy4-openai-compatible
+                base_url: <OpenAI-compatible endpoint>
+                env_key: OPENAI_API_KEY
+                wire_api: responses
+                supports_websockets: false
+                capabilities:
+                  remote_compaction: unsupported
+                  external_web_access: false
+    n_attempts: 1
+    timeout_multiplier: 1.0
+    agent_timeout_multiplier: 1.0
+    agent_setup_timeout_multiplier: 2.5
+    n_concurrent_trials: 4
+    datasets:
+      - path: <sec-b-task-data>/tasks
   rerun_command: |-
     OPENAI_BASE_URL=<OpenAI-compatible endpoint> OPENAI_API_KEY=<key> \
-      PYTHONPATH=<codex adapter dir> harbor run -p <sec-b-task-data>/tasks \
-      -a codex_agent:Hy4Codex -m openai/hy4 --ak reasoning_effort=max --ak version=0.162.1 \
-      --ak web_search=disabled --ak 'config={"model_provider":"hy4resp","model_providers":{"hy4resp":{"name":"hy4-openai-compatible","base_url":"<OPENAI_BASE_URL>","env_key":"OPENAI_API_KEY","wire_api":"responses","supports_websockets":false,"capabilities":{"remote_compaction":"unsupported","external_web_access":false}}}}' \
-      -k 1 -n 4 --agent-setup-timeout-multiplier 2.5 --agent-timeout-multiplier 1 -y
+      PYTHONPATH=<codex adapter dir> harbor run -c codex-sec-b.yaml -y
+      (save rerun_job_config as codex-sec-b.yaml; set datasets[0].path to the sec-b task data)
+
 notes: |-
-  Harness/agent: codex_agent:Hy4Codex, a local subclass of Harbor 0.23.0's installed Codex agent (source agents/hy4/codex/codex_agent.py, sha256 12b44881b15dc33788c50fd8d8f9b93f26602b6f768d32b1e80c1aa17801ab42) running Codex CLI 0.162.1 with web search disabled. Effective reasoning level: max, requested with --ak reasoning_effort=max; every Codex rollout JSONL records reasoning_effort=max in turn_context. Grader: Harbor 0.23.0 verifier with benchmark package penguinharness-benchmark-sec-b version 0.1.3 (last_update 2026-11-27T05:56:02Z), source commit 5f818bb120c6d4cd8a88ff0e5ccf4717daa44214.
+  Harness/agent: codex_agent:Hy4Codex, a local subclass of Harbor 0.23.0's installed Codex agent (source agents/hy4/codex/codex_agent.py, sha256 c4cfac077a8756c5a5fe5bd4ddfd6b0650ef4d683b21bcde056bde6064f513cb) running Codex CLI 0.162.1 with web search disabled; enforces the agent-side run_timeout on codex exec with timeout -k 30 and grades partial results when it expires. Effective reasoning level: max, requested with --ak reasoning_effort=max; every Codex rollout JSONL records reasoning_effort=max in turn_context. Grader: Harbor 0.23.0 verifier with benchmark package penguinharness-benchmark-sec-b version 0.1.3 (last_update 2026-11-27T05:56:02Z), source commit 5f818bb120c6d4cd8a88ff0e5ccf4717daa44214.
 
   Model: hy4, provider: tencent-cloud, called via the standard OpenAI-compatible chat/completions and responses APIs. Three attempts per task. Effective reasoning level is max in all 600 trials across the four harnesses; per-trial redacted evidence (artifact path, field, value, sha256) is in agents/hy4/evidence/max-evidence-codex.jsonl.
 
-  Time budget: all four harnesses use the same per-section budget from the official job.yaml: Harbor override_timeout_sec=2100 s and override_setup_timeout_sec=900 s. PenguinHarness and DeepSeek Harness also pass the official agent-side run_timeout to the agent (recorded per section in harness_setting), while Pi and Codex have no agent-side run_timeout option and rely on Harbor's override_timeout_sec as the hard limit. On 2026-12-23, 20 trials in this experiment were re-run under this unified per-section budget, replacing earlier trials whose effective cap differed. All 600 trials across the four harnesses now use the per-section budget above.
+  Time budget: all four harnesses use the same per-section budget from the official job.yaml: the agent-side run_timeout is 30m (1800 s) and Harbor's override_timeout_sec=2100 s (30m + 300 s) is kept as the outer hard limit that includes the 5-minute wrap-up reserve; override_setup_timeout_sec=900 s. PenguinHarness (penguin run --timeout) and DeepSeek Harness (dsh-run.sh timeout) natively stop the agent at run_timeout. Pi and Codex enforce the same run_timeout inside the agent command with timeout -k 30 (Pi patch and Hy4Codex adapter); on timeout (exit 124/137) the wrapper exits 0 so Harbor records a normal agent end and still grades the partial artifacts. All four arms therefore have identical answer budgets per section (15m/30m/10m/40m/25m for Sec A/B/C/D/E). On 2026-12-23, 20 trials in this experiment were re-run after aligning the Harbor timeout caps with the official job.yaml. No trial in this experiment exceeded the official run_timeout, so the later agent-side enforcement for Pi and Codex did not require further re-runs. All 600 trials across the four harnesses now use the per-section budget above.
 
   duration_ms is the agent execution wall-clock time in milliseconds (agent_execution.finished_at minus agent_execution.started_at in result.json); summary duration_ms is the average of the three attempts. Trials were scored per the benchmark scoring rules: a trial counts when the verifier produced a reward, and failed or timed-out trials keep their verifier reward together with an error_reason. Trials that failed before execution due to a configuration error (unsupported hosted tool, missing environment variable) or a zero-token infrastructure error were not scored and were re-run. Where more than three valid trials exist, three distinct repetition batches were taken in completion order without selecting on score. Costs use hy4 token rates ($0.428571/M input, $0.021429/M cached input, $1.285714/M output). Token counts come from harness session logs; n_input_tokens is total input including cached tokens per RFC-0002 and n_cache_tokens is the cached subset; trials that errored before any usage was recorded carry 0 tokens. Adapter sources, local patches, evidence and rerun commands are recorded in harness_setting and agents/hy4/.

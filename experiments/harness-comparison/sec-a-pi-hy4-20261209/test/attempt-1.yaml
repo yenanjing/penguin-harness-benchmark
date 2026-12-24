@@ -61,13 +61,13 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-a
     task_id: CASE-007-harveylab_reps_diligence_discrepancy_hard
-  time: '2026-12-16T04:54:22Z'
-  score: 100.00
-  cost: 0.3681
-  duration_ms: 1052484
-  n_input_tokens: 4452394
-  n_cache_tokens: 4051264
-  n_output_tokens: 85062
+  time: '2026-12-23T17:52:15Z'
+  score: 0.00
+  cost: 0.0881
+  duration_ms: 238146
+  n_input_tokens: 514368
+  n_cache_tokens: 433344
+  n_output_tokens: 34310
 - source:
   - benchmark_id: penguinharness-benchmark-sec-a
     task_id: CASE-008-fdabench_app_sentiment_xsource_hard_v2

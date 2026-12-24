@@ -1,9 +1,9 @@
-time: '2026-12-23T09:33:45Z'
-score_mean: 16.67
-score_std: 11.55
+time: '2026-12-23T18:32:08Z'
+score_mean: 10.00
+score_std: 0.00
 n_attempt: 3
-cost: 1.83
-duration_ms: 8283521
-n_input_tokens: 29454471
-n_cache_tokens: 27889920
-n_output_tokens: 435922
+cost: 1.5
+duration_ms: 7055289
+n_input_tokens: 23607805.67
+n_cache_tokens: 22431018.67
+n_output_tokens: 403301

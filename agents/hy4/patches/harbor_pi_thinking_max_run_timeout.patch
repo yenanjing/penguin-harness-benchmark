@@ -1,0 +1,95 @@
+--- a/src/harbor/agents/installed/pi.py
++++ b/src/harbor/agents/installed/pi.py
+@@ -1,4 +1,5 @@
+ import json
++import re
+ import shlex
+ from pathlib import PurePosixPath
+ from typing import Annotated, Any, Literal, override
+@@ -30,17 +31,30 @@
+ _MODELS_FILENAME = "models.json"
+ _CUSTOM_PROVIDER = "harbor-endpoint"
+ 
+-_PI_THINKING_CHOICES = ("off", "minimal", "low", "medium", "high", "xhigh")
++_PI_THINKING_CHOICES = ("off", "minimal", "low", "medium", "high", "xhigh", "max")
++
++_DURATION_RE = re.compile(r"^([1-9][0-9]*)([smh]?)$")
++_DURATION_UNITS = {"": 1, "s": 1, "m": 60, "h": 3600}
++
++
++def _duration_seconds(duration: str) -> int:
++    match = _DURATION_RE.match(duration)
++    if match is None:
++        raise ValueError(f"invalid duration {duration!r} (use forms like 90s, 15m, 2h)")
++    return int(match.group(1)) * _DURATION_UNITS[match.group(2)]
+ 
+ 
+ class PiOptions(InstalledAgentOptions):
+     thinking: Annotated[
+-        Literal["off", "minimal", "low", "medium", "high", "xhigh"] | None,
++        Literal["off", "minimal", "low", "medium", "high", "xhigh", "max"] | None,
+         Cli("--thinking"),
+     ] = Field(default=None, description="Thinking level.")
+     model_api: str | None = Field(
+         default=None, description="API style for a custom endpoint."
+     )
++    run_timeout: str | None = Field(
++        default=None, description="Agent-side wall-clock cap, e.g. 40m."
++    )
+ 
+ 
+ class Pi(BaseInstalledAgent):
+@@ -61,6 +75,8 @@
+         if model_api is not None and not isinstance(model_api, str):
+             raise TypeError("model_api must be a string")
+         super().__init__(*args, model_api=model_api, **kwargs)
++        if self.options.run_timeout is not None:
++            _duration_seconds(self.options.run_timeout)
+ 
+     @staticmethod
+     @override
+@@ -139,7 +155,7 @@
+                     "baseUrl": endpoint,
+                     "apiKey": f"${api_key_env}",
+                     "api": model_api,
+-                    "models": [{"id": model_id}],
++                    "models": [{"id": model_id, "reasoning": True, "thinkingLevelMap": {"xhigh": "xhigh", "max": "max"}}],
+                 }
+             }
+         }
+@@ -215,6 +231,19 @@
+             cli_flags += " "
+         resume_flag = "--continue " if self._resume else ""
+ 
++        timeout_close = ""
++        if self.options.run_timeout:
++            pi_command = (
++                f"{{ {pi_env_prefix}timeout -k 30 "
++                f"{_duration_seconds(self.options.run_timeout)}s pi"
++            )
++            timeout_close = (
++                '; rc=$?; if [ "$rc" -eq 124 ] || [ "$rc" -eq 137 ]; then exit 0; fi; '
++                'exit "$rc"; }'
++            )
++        else:
++            pi_command = f"{pi_env_prefix}pi"
++
+         skills_command = self._build_register_skills_command()
+         if skills_command:
+             await self.exec_as_agent(environment, command=skills_command)
+@@ -223,13 +252,13 @@
+             environment,
+             command=(
+                 f". ~/.nvm/nvm.sh; "
+-                f"{pi_env_prefix}pi --print --mode json "
++                f"{pi_command} --print --mode json "
+                 f"--session-dir /logs/agent/pi/sessions "
+                 f"{resume_flag}"
+                 f"{model_args}"
+                 f"{cli_flags}"
+                 f"{escaped_instruction} "
+-                f'2>&1 </dev/null | grep -v \'"type":"message_update"\' | stdbuf -oL tee /logs/agent/{self._OUTPUT_FILENAME}'
++                f'2>&1 </dev/null{timeout_close} | grep -v \'"type":"message_update"\' | stdbuf -oL tee /logs/agent/{self._OUTPUT_FILENAME}'
+             ),
+             env=env,
+         )

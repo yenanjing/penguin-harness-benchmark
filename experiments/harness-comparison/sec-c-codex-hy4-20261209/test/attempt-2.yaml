@@ -41,34 +41,33 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-c
     task_id: CASE-005-support-1511-helpscout-customer-merge
-  time: '2026-12-18T06:47:11Z'
-  score: 0.00
-  cost: 0.143
-  duration_ms: 900356
-  n_input_tokens: 2978742
-  n_cache_tokens: 2872320
-  n_output_tokens: 27859
-  error_reason: 'agent_timeout'
+  time: '2026-12-23T19:52:10Z'
+  score: 100.00
+  cost: 0.1112
+  duration_ms: 600862
+  n_input_tokens: 2231970
+  n_cache_tokens: 2146560
+  n_output_tokens: 22208
 - source:
   - benchmark_id: penguinharness-benchmark-sec-c
     task_id: CASE-006-finance-4020-tax-prep-summary
-  time: '2026-12-18T06:37:20Z'
+  time: '2026-12-23T19:44:50Z'
   score: 100.00
-  cost: 0.0569
-  duration_ms: 719047
-  n_input_tokens: 740962
-  n_cache_tokens: 685888
-  n_output_tokens: 14433
+  cost: 0.0483
+  duration_ms: 157665
+  n_input_tokens: 674759
+  n_cache_tokens: 631296
+  n_output_tokens: 12570
 - source:
   - benchmark_id: penguinharness-benchmark-sec-c
     task_id: CASE-007-hr-5066-intern-program-coordination
-  time: '2026-12-18T06:38:47Z'
+  time: '2026-12-23T19:46:02Z'
   score: 100.00
-  cost: 0.0752
-  duration_ms: 803165
-  n_input_tokens: 1017039
-  n_cache_tokens: 955328
-  n_output_tokens: 22027
+  cost: 0.0706
+  duration_ms: 233707
+  n_input_tokens: 881092
+  n_cache_tokens: 810048
+  n_output_tokens: 17716
 - source:
   - benchmark_id: penguinharness-benchmark-sec-c
     task_id: CASE-008-marketing-1011-ad-performance-review

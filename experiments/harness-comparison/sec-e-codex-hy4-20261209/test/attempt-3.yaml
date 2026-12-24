@@ -11,14 +11,13 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-002-html-js-filter
-  time: '2026-12-18T17:55:34Z'
+  time: '2026-12-23T17:21:07Z'
   score: 100.00
-  cost: 0.26
-  duration_ms: 1800391
-  n_input_tokens: 4683318
-  n_cache_tokens: 4563456
-  n_output_tokens: 86195
-  error_reason: 'agent_timeout'
+  cost: 0.2777
+  duration_ms: 836658
+  n_input_tokens: 4420695
+  n_cache_tokens: 4287680
+  n_output_tokens: 100159
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-003-bun-sourcemap-leak
@@ -92,10 +91,10 @@
 - source:
   - benchmark_id: penguinharness-benchmark-sec-e
     task_id: CASE-010-freecad-platform-drawing
-  time: '2026-12-18T17:51:33Z'
-  score: 0.00
-  cost: 0.2332
-  duration_ms: 1742750
-  n_input_tokens: 5329335
-  n_cache_tokens: 5220736
-  n_output_tokens: 58129
+  time: '2026-12-23T17:18:14Z'
+  score: 100.00
+  cost: 0.3042
+  duration_ms: 827482
+  n_input_tokens: 5306746
+  n_cache_tokens: 5022144
+  n_output_tokens: 57994

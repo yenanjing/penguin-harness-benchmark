@@ -7,13 +7,13 @@ Supporting sources for the `hy4` cross-harness comparison in
 
 | Harness | Path | Description | sha256 |
 | --- | --- | --- | --- |
-| Codex | `codex/codex_agent.py` | `codex_agent:Hy4Codex`, a local subclass of Harbor 0.23.0's installed Codex agent (routes the model through a custom OpenAI-compatible Responses provider, disables web search) | `12b44881b15dc33788c50fd8d8f9b93f26602b6f768d32b1e80c1aa17801ab42` |
+| Codex | `codex/codex_agent.py` | `codex_agent:Hy4Codex`, a local subclass of Harbor 0.23.0's installed Codex agent (routes the model through a custom OpenAI-compatible Responses provider, disables web search, enforces the official agent-side `run_timeout` on `codex exec` with `timeout -k 30` and grades the partial output when it expires) | `c4cfac077a8756c5a5fe5bd4ddfd6b0650ef4d683b21bcde056bde6064f513cb` |
 | DeepSeek Harness | `dsh_harbor/dsh_agent.py` | `dsh_harbor:DshAgent` local Harbor agent adapter | `3466b9c761de20f2898a2981669fcc9cdb0f849c0b3bbd432aba5482ce0e7ec2` |
 | DeepSeek Harness | `dsh_harbor/dsh-run.sh` | container-side shot runner | `e5024e1550015f90e365791e0ce9d5e266b088399dc13d8496f420fe83137bc0` |
 | DeepSeek Harness | `dsh_harbor/dsh-settings.yaml` | headless profile template (`reasoningEfforts` includes `max`) | `e6f71d00bf3912052fe1ee23fdce06792426a7875a0e656393f551430c65921e` |
 | DeepSeek Harness | `dsh_harbor/dsh-install.sh` | container-side installer | `46d57ab69ac0879a1a7620e63818e0df8b1e8f85ec70fc3e12c967338cda4fe6` |
 | DeepSeek Harness | `dsh_harbor/__init__.py` | package export | `f6f25b968cd98c703a4b405e2e3a02324b90c2c930c06c22917876e7213f1f4f` |
-| Pi | `patches/harbor_pi_thinking_max.patch` | patch for Harbor 0.23.0 `src/harbor/agents/installed/pi.py`: accepts `thinking=max` and declares `reasoning: true` / `thinkingLevelMap` in the generated `models.json` | `be15d5d94bad97282e38250354f4772a3d815434a1540c501a66dee8de863023` |
+| Pi | `patches/harbor_pi_thinking_max_run_timeout.patch` | patch for Harbor 0.23.0 `src/harbor/agents/installed/pi.py`: accepts `thinking=max`, declares `reasoning: true` / `thinkingLevelMap` in the generated `models.json`, and adds `run_timeout` which wraps `pi` in `timeout -k 30` so the official agent-side answer budget is enforced while partial results are still graded | `eead4a28baca55fd3edc42e99ef252cc32633d5d3d845c9f6789adf2a413df54` |
 | PenguinHarness | `patches/penguin_agent_hy4_mmsp_pin_058.patch` | patch for `agents/penguin_agent/agent.py` at adapter commit `8a507af0329fed8f9a1baf44d1364b438340c78a`: uploads and pins `@prismshadow/mmsp` to 0.5.8 | `fdf7d10564cfe0176097becbdf9059fe83c4ebfc91f4682dfb94c2384d0185b2` |
 
 The `dsh_harbor/` files are the deployed adapter files with one internal gateway
@@ -44,5 +44,14 @@ No API keys, endpoints, hosts or provider account details are included.
 ## Reproduction
 
 Each experiment's `meta_info.yaml` records `harness_setting.rerun_command`,
-the per-section time budget (`override_timeout_sec`, `override_setup_timeout_sec`),
+`harness_setting.rerun_job_config`, the per-section time budget
+(`run_timeout`, `override_timeout_sec`, `override_setup_timeout_sec`),
 `n_concurrent_trials`, versions and model settings.
+
+All four harnesses use the same budget from the official section `job.yaml`:
+the agent-side `run_timeout` (15m/30m/10m/40m/25m for Sec A/B/C/D/E) is passed
+to each agent, and Harbor's `override_timeout_sec` equals `run_timeout + 300 s`
+(1200/2100/900/2700/1800) as the outer hard cap that includes the 5-minute
+wrap-up reserve. PenguinHarness and DeepSeek Harness support `run_timeout`
+natively; Pi and Codex enforce it through the local patch/adapter above with
+`timeout -k 30`, exiting 0 on timeout so partial artifacts are still graded.
