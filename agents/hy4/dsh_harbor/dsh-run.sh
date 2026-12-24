@@ -26,13 +26,16 @@ fi
 
 remaining_sec() {
   # Seconds left on the shared deadline with millisecond precision; 0 = expired.
+  # Anything under 1 ms is reported as expired: the value below is truncated to
+  # milliseconds, and "0.000" would make GNU timeout disable the limit instead
+  # of treating the budget as exhausted.
   local left_ns
   if [ -z "$DEADLINE_NS" ]; then
     echo ""
     return
   fi
   left_ns=$(( DEADLINE_NS - $(date +%s%N) ))
-  if [ "$left_ns" -le 0 ]; then
+  if [ "$left_ns" -lt 1000000 ]; then
     echo "0"
     return
   fi
